@@ -1,7 +1,7 @@
 # RR27 study protocol, version 1.3 (DSDA testbed and frozen HRRS screening)
 
 Frozen on 27 November 2026, before any simulation under this version was run.
-Version 1.3 implements the specification of 27 November 2026 (L. Touiti):
+Version 1.3 implements the specification of 27 November 2026:
 the study is restricted to the 82 injury crashes of RR27 and traces how the
 uncertainty of integer PKs propagates from DSDA to HRRS screening. It is labelled
 1.3 because versions 1.0 to 1.2 of the testbed protocol already exist
