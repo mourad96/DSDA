@@ -1,0 +1,22 @@
+label,role,item,statistic,value,detail
+confirmatory,formal Tier 1,"frequency scan, L_max = 3 km",most likely cluster,PK 33-35,"[32.5, 35.5)"
+confirmatory,formal Tier 1,"frequency scan, L_max = 3 km",LLR,10.5688,
+confirmatory,formal Tier 1,"frequency scan, L_max = 3 km",crashes in cluster,33,
+confirmatory,formal Tier 1,"frequency scan, L_max = 3 km",p_adj,9.999e-05,"M = 10000, seed 2026"
+confirmatory,formal Tier 1,"frequency scan, L_max = 3 km",Tier 1,True,
+secondary diagnostic,fatal-crash scan,"26 fatal crashes, L_max = 3 km",most likely cluster,PK 33-34,"[32.5, 34.5)"
+secondary diagnostic,fatal-crash scan,"26 fatal crashes, L_max = 3 km",p_adj,0.0432957,
+confirmatory,formal Tier 1,"frequency scan, L_max = 5 km",most likely cluster,PK 33-37,"[32.5, 37.5)"
+confirmatory,formal Tier 1,"frequency scan, L_max = 5 km",LLR,20.2,
+confirmatory,formal Tier 1,"frequency scan, L_max = 5 km",crashes in cluster,53,
+confirmatory,formal Tier 1,"frequency scan, L_max = 5 km",p_adj,9.999e-05,"M = 10000, seed 2026"
+confirmatory,formal Tier 1,"frequency scan, L_max = 5 km",Tier 1,True,
+secondary diagnostic,fatal-crash scan,"26 fatal crashes, L_max = 5 km",most likely cluster,PK 33-37,"[32.5, 37.5)"
+secondary diagnostic,fatal-crash scan,"26 fatal crashes, L_max = 5 km",p_adj,0.0236976,
+secondary diagnostic,intact-OSS randomisation scan,"82 crashes, OSS intact, L_max = 5 km",most likely cluster,PK 33-35,
+secondary diagnostic,intact-OSS randomisation scan,"82 crashes, OSS intact, L_max = 5 km",z,3.90293,
+secondary diagnostic,intact-OSS randomisation scan,"82 crashes, OSS intact, L_max = 5 km",p_adj,0.039896,
+secondary diagnostic,PK 41 permutation,PK 41,OSS,107,
+secondary diagnostic,PK 41 permutation,PK 41,OSS rank,1,
+secondary diagnostic,PK 41 permutation,PK 41,p_raw,0.0264974,
+secondary diagnostic,PK 41 permutation,PK 41,p_adj,0.474353,

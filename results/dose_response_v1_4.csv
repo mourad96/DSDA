@@ -1,0 +1,217 @@
+label,axis,level_pct,configuration,policy,metric,mean,replicates_defined,p2_5,p97_5
+control,non-regression,,S1 (non-regression),DSDA decisions,"identical to v1.3 cache (cs, PK, reported PK)",True,1000,,
+exploratory,a: PK shift,0,level 0,B fail-safe hybrid,sub_S2_detected_pct,100,1000,100,100
+exploratory,a: PK shift,0,level 0,B fail-safe hybrid,scan_jaccard_L3,1,1000,1,1
+exploratory,a: PK shift,0,level 0,B fail-safe hybrid,scan_jaccard_L5,1,1000,1,1
+exploratory,a: PK shift,0,level 0,B fail-safe hybrid,wrong_pk_pct,0,1000,0,0
+exploratory,a: PK shift,0,level 0,B fail-safe hybrid,spearman_oss_profile,1,1000,1,1
+exploratory,a: PK shift,0,level 0,C ungated best candidate,sub_S2_detected_pct,100,1000,100,100
+exploratory,a: PK shift,0,level 0,C ungated best candidate,scan_jaccard_L3,1,1000,1,1
+exploratory,a: PK shift,0,level 0,C ungated best candidate,scan_jaccard_L5,0.993,1000,1,1
+exploratory,a: PK shift,0,level 0,C ungated best candidate,wrong_pk_pct,1.08537,1000,0,4.87805
+exploratory,a: PK shift,0,level 0,C ungated best candidate,spearman_oss_profile,0.995154,1000,0.943537,1
+exploratory,a: PK shift,0,level 0,D nominal PK only,sub_S2_detected_pct,100,1000,100,100
+exploratory,a: PK shift,0,level 0,D nominal PK only,scan_jaccard_L3,1,1000,1,1
+exploratory,a: PK shift,0,level 0,D nominal PK only,scan_jaccard_L5,1,1000,1,1
+exploratory,a: PK shift,0,level 0,D nominal PK only,wrong_pk_pct,0,1000,0,0
+exploratory,a: PK shift,0,level 0,D nominal PK only,spearman_oss_profile,1,1000,1,1
+exploratory,a: PK shift,0,level 0,B - D,sub_S2_detected_pct,0,1000,0,0
+exploratory,a: PK shift,0,level 0,B - D,scan_jaccard_L3,0,1000,0,0
+exploratory,a: PK shift,0,level 0,B - D,scan_jaccard_L5,0,1000,0,0
+exploratory,a: PK shift,0,level 0,B - D,wrong_pk_pct,0,1000,0,0
+exploratory,a: PK shift,0,level 0,B - D,spearman_oss_profile,0,1000,0,0
+exploratory,a: PK shift,0,level 0,C - D,sub_S2_detected_pct,0,1000,0,0
+exploratory,a: PK shift,0,level 0,C - D,scan_jaccard_L3,0,1000,0,0
+exploratory,a: PK shift,0,level 0,C - D,scan_jaccard_L5,-0.007,1000,0,0
+exploratory,a: PK shift,0,level 0,C - D,wrong_pk_pct,1.08537,1000,0,4.87805
+exploratory,a: PK shift,0,level 0,C - D,spearman_oss_profile,-0.00484569,1000,-0.0564626,0
+exploratory,a: PK shift,5,shift 5%,B fail-safe hybrid,sub_S2_detected_pct,100,1000,100,100
+exploratory,a: PK shift,5,shift 5%,B fail-safe hybrid,scan_jaccard_L3,0.770967,1000,0.2,1
+exploratory,a: PK shift,5,shift 5%,B fail-safe hybrid,scan_jaccard_L5,0.999067,1000,1,1
+exploratory,a: PK shift,5,shift 5%,B fail-safe hybrid,wrong_pk_pct,4.78516,1000,1.21951,9.7561
+exploratory,a: PK shift,5,shift 5%,B fail-safe hybrid,spearman_oss_profile,0.97591,1000,0.887868,1
+exploratory,a: PK shift,5,shift 5%,C ungated best candidate,sub_S2_detected_pct,100,1000,100,100
+exploratory,a: PK shift,5,shift 5%,C ungated best candidate,scan_jaccard_L3,0.781067,1000,0.5,1
+exploratory,a: PK shift,5,shift 5%,C ungated best candidate,scan_jaccard_L5,0.9872,1000,0.666667,1
+exploratory,a: PK shift,5,shift 5%,C ungated best candidate,wrong_pk_pct,5.81718,1000,1.21951,10.9756
+exploratory,a: PK shift,5,shift 5%,C ungated best candidate,spearman_oss_profile,0.971029,1000,0.878057,1
+exploratory,a: PK shift,5,shift 5%,D nominal PK only,sub_S2_detected_pct,100,1000,100,100
+exploratory,a: PK shift,5,shift 5%,D nominal PK only,scan_jaccard_L3,0.770967,1000,0.2,1
+exploratory,a: PK shift,5,shift 5%,D nominal PK only,scan_jaccard_L5,0.999067,1000,1,1
+exploratory,a: PK shift,5,shift 5%,D nominal PK only,wrong_pk_pct,4.78516,1000,1.21951,9.7561
+exploratory,a: PK shift,5,shift 5%,D nominal PK only,spearman_oss_profile,0.97591,1000,0.887868,1
+exploratory,a: PK shift,5,shift 5%,B - D,sub_S2_detected_pct,0,1000,0,0
+exploratory,a: PK shift,5,shift 5%,B - D,scan_jaccard_L3,0,1000,0,0
+exploratory,a: PK shift,5,shift 5%,B - D,scan_jaccard_L5,0,1000,0,0
+exploratory,a: PK shift,5,shift 5%,B - D,wrong_pk_pct,0,1000,0,0
+exploratory,a: PK shift,5,shift 5%,B - D,spearman_oss_profile,0,1000,0,0
+exploratory,a: PK shift,5,shift 5%,C - D,sub_S2_detected_pct,0,1000,0,0
+exploratory,a: PK shift,5,shift 5%,C - D,scan_jaccard_L3,0.0101,1000,0,0
+exploratory,a: PK shift,5,shift 5%,C - D,scan_jaccard_L5,-0.0118667,1000,-0.333333,0
+exploratory,a: PK shift,5,shift 5%,C - D,wrong_pk_pct,1.03203,1000,0,4.87805
+exploratory,a: PK shift,5,shift 5%,C - D,spearman_oss_profile,-0.00488112,1000,-0.0475401,0
+exploratory,a: PK shift,10,shift 10%,B fail-safe hybrid,sub_S2_detected_pct,100,1000,100,100
+exploratory,a: PK shift,10,shift 10%,B fail-safe hybrid,scan_jaccard_L3,0.703933,1000,0.2,1
+exploratory,a: PK shift,10,shift 10%,B fail-safe hybrid,scan_jaccard_L5,0.9946,1000,1,1
+exploratory,a: PK shift,10,shift 10%,B fail-safe hybrid,wrong_pk_pct,9.46214,1000,3.65854,16.0494
+exploratory,a: PK shift,10,shift 10%,B fail-safe hybrid,spearman_oss_profile,0.95523,1000,0.840576,0.997775
+exploratory,a: PK shift,10,shift 10%,C ungated best candidate,sub_S2_detected_pct,100,1000,100,100
+exploratory,a: PK shift,10,shift 10%,C ungated best candidate,scan_jaccard_L3,0.7224,1000,0.2,1
+exploratory,a: PK shift,10,shift 10%,C ungated best candidate,scan_jaccard_L5,0.98,1000,0.666667,1
+exploratory,a: PK shift,10,shift 10%,C ungated best candidate,wrong_pk_pct,10.4488,1000,4.84985,17.284
+exploratory,a: PK shift,10,shift 10%,C ungated best candidate,spearman_oss_profile,0.94968,1000,0.831119,0.997775
+exploratory,a: PK shift,10,shift 10%,D nominal PK only,sub_S2_detected_pct,100,1000,100,100
+exploratory,a: PK shift,10,shift 10%,D nominal PK only,scan_jaccard_L3,0.703933,1000,0.2,1
+exploratory,a: PK shift,10,shift 10%,D nominal PK only,scan_jaccard_L5,0.9946,1000,1,1
+exploratory,a: PK shift,10,shift 10%,D nominal PK only,wrong_pk_pct,9.46214,1000,3.65854,16.0494
+exploratory,a: PK shift,10,shift 10%,D nominal PK only,spearman_oss_profile,0.95523,1000,0.840576,0.997775
+exploratory,a: PK shift,10,shift 10%,B - D,sub_S2_detected_pct,0,1000,0,0
+exploratory,a: PK shift,10,shift 10%,B - D,scan_jaccard_L3,0,1000,0,0
+exploratory,a: PK shift,10,shift 10%,B - D,scan_jaccard_L5,0,1000,0,0
+exploratory,a: PK shift,10,shift 10%,B - D,wrong_pk_pct,0,1000,0,0
+exploratory,a: PK shift,10,shift 10%,B - D,spearman_oss_profile,0,1000,0,0
+exploratory,a: PK shift,10,shift 10%,C - D,sub_S2_detected_pct,0,1000,0,0
+exploratory,a: PK shift,10,shift 10%,C - D,scan_jaccard_L3,0.0184667,1000,0,0.3
+exploratory,a: PK shift,10,shift 10%,C - D,scan_jaccard_L5,-0.0146,1000,-0.333333,0
+exploratory,a: PK shift,10,shift 10%,C - D,wrong_pk_pct,0.986667,1000,0,4.87805
+exploratory,a: PK shift,10,shift 10%,C - D,spearman_oss_profile,-0.00554985,1000,-0.0623774,0.000761763
+exploratory,a: PK shift,15,shift 15%,B fail-safe hybrid,sub_S2_detected_pct,100,1000,100,100
+exploratory,a: PK shift,15,shift 15%,B fail-safe hybrid,scan_jaccard_L3,0.669833,1000,0.2,1
+exploratory,a: PK shift,15,shift 15%,B fail-safe hybrid,scan_jaccard_L5,0.989,1000,0.8,1
+exploratory,a: PK shift,15,shift 15%,B fail-safe hybrid,wrong_pk_pct,14.3514,1000,7.31707,22.2222
+exploratory,a: PK shift,15,shift 15%,B fail-safe hybrid,spearman_oss_profile,0.932904,1000,0.788326,0.994806
+exploratory,a: PK shift,15,shift 15%,C ungated best candidate,sub_S2_detected_pct,100,1000,100,100
+exploratory,a: PK shift,15,shift 15%,C ungated best candidate,scan_jaccard_L3,0.6955,1000,0.2,1
+exploratory,a: PK shift,15,shift 15%,C ungated best candidate,scan_jaccard_L5,0.970867,1000,0.666667,1
+exploratory,a: PK shift,15,shift 15%,C ungated best candidate,wrong_pk_pct,15.2676,1000,7.40741,23.1707
+exploratory,a: PK shift,15,shift 15%,C ungated best candidate,spearman_oss_profile,0.927129,1000,0.777748,0.994048
+exploratory,a: PK shift,15,shift 15%,D nominal PK only,sub_S2_detected_pct,100,1000,100,100
+exploratory,a: PK shift,15,shift 15%,D nominal PK only,scan_jaccard_L3,0.669833,1000,0.2,1
+exploratory,a: PK shift,15,shift 15%,D nominal PK only,scan_jaccard_L5,0.989,1000,0.8,1
+exploratory,a: PK shift,15,shift 15%,D nominal PK only,wrong_pk_pct,14.3514,1000,7.31707,22.2222
+exploratory,a: PK shift,15,shift 15%,D nominal PK only,spearman_oss_profile,0.932904,1000,0.788326,0.994806
+exploratory,a: PK shift,15,shift 15%,B - D,sub_S2_detected_pct,0,1000,0,0
+exploratory,a: PK shift,15,shift 15%,B - D,scan_jaccard_L3,0,1000,0,0
+exploratory,a: PK shift,15,shift 15%,B - D,scan_jaccard_L5,0,1000,0,0
+exploratory,a: PK shift,15,shift 15%,B - D,wrong_pk_pct,0,1000,0,0
+exploratory,a: PK shift,15,shift 15%,B - D,spearman_oss_profile,0,1000,0,0
+exploratory,a: PK shift,15,shift 15%,C - D,sub_S2_detected_pct,0,1000,0,0
+exploratory,a: PK shift,15,shift 15%,C - D,scan_jaccard_L3,0.0256667,1000,0,0.8
+exploratory,a: PK shift,15,shift 15%,C - D,scan_jaccard_L5,-0.0181333,1000,-0.333333,0
+exploratory,a: PK shift,15,shift 15%,C - D,wrong_pk_pct,0.916266,1000,0,4.87805
+exploratory,a: PK shift,15,shift 15%,C - D,spearman_oss_profile,-0.00577519,1000,-0.0653466,0.000873171
+exploratory,a: PK shift,20,shift 20%,B fail-safe hybrid,sub_S2_detected_pct,100,1000,100,100
+exploratory,a: PK shift,20,shift 20%,B fail-safe hybrid,scan_jaccard_L3,0.6632,1000,0.2,1
+exploratory,a: PK shift,20,shift 20%,B fail-safe hybrid,scan_jaccard_L5,0.9816,1000,0.796667,1
+exploratory,a: PK shift,20,shift 20%,B fail-safe hybrid,wrong_pk_pct,19.2573,1000,10.9756,28.0488
+exploratory,a: PK shift,20,shift 20%,B fail-safe hybrid,spearman_oss_profile,0.910153,1000,0.751409,0.991102
+exploratory,a: PK shift,20,shift 20%,C ungated best candidate,sub_S2_detected_pct,100,1000,100,100
+exploratory,a: PK shift,20,shift 20%,C ungated best candidate,scan_jaccard_L3,0.681733,1000,0.2,1
+exploratory,a: PK shift,20,shift 20%,C ungated best candidate,scan_jaccard_L5,0.960267,1000,0.666667,1
+exploratory,a: PK shift,20,shift 20%,C ungated best candidate,wrong_pk_pct,20.1203,1000,11.1111,28.763
+exploratory,a: PK shift,20,shift 20%,C ungated best candidate,spearman_oss_profile,0.903888,1000,0.74079,0.988929
+exploratory,a: PK shift,20,shift 20%,D nominal PK only,sub_S2_detected_pct,100,1000,100,100
+exploratory,a: PK shift,20,shift 20%,D nominal PK only,scan_jaccard_L3,0.6632,1000,0.2,1
+exploratory,a: PK shift,20,shift 20%,D nominal PK only,scan_jaccard_L5,0.9816,1000,0.796667,1
+exploratory,a: PK shift,20,shift 20%,D nominal PK only,wrong_pk_pct,19.2573,1000,10.9756,28.0488
+exploratory,a: PK shift,20,shift 20%,D nominal PK only,spearman_oss_profile,0.910153,1000,0.751409,0.991102
+exploratory,a: PK shift,20,shift 20%,B - D,sub_S2_detected_pct,0,1000,0,0
+exploratory,a: PK shift,20,shift 20%,B - D,scan_jaccard_L3,0,1000,0,0
+exploratory,a: PK shift,20,shift 20%,B - D,scan_jaccard_L5,0,1000,0,0
+exploratory,a: PK shift,20,shift 20%,B - D,wrong_pk_pct,0,1000,0,0
+exploratory,a: PK shift,20,shift 20%,B - D,spearman_oss_profile,0,1000,0,0
+exploratory,a: PK shift,20,shift 20%,C - D,sub_S2_detected_pct,0,1000,0,0
+exploratory,a: PK shift,20,shift 20%,C - D,scan_jaccard_L3,0.0185333,1000,0,0.3
+exploratory,a: PK shift,20,shift 20%,C - D,scan_jaccard_L5,-0.0213333,1000,-0.333333,0
+exploratory,a: PK shift,20,shift 20%,C - D,wrong_pk_pct,0.86302,1000,0,4.87805
+exploratory,a: PK shift,20,shift 20%,C - D,spearman_oss_profile,-0.00626525,1000,-0.0659771,0.000761982
+diagnostic bound,b: missing PK,0,level 0,A accepted only (diagnostic),sub_S2_detected_pct,1.3,1000,0,0
+diagnostic bound,b: missing PK,0,level 0,A accepted only (diagnostic),scan_jaccard_L3,0,1000,0,0
+diagnostic bound,b: missing PK,0,level 0,A accepted only (diagnostic),scan_jaccard_L5,0.148807,1000,0,0.25
+diagnostic bound,b: missing PK,0,level 0,A accepted only (diagnostic),wrong_pk_pct,0,1000,0,0
+diagnostic bound,b: missing PK,0,level 0,A accepted only (diagnostic),spearman_oss_profile,0.195039,1000,-0.0651829,0.328438
+exploratory,b: missing PK,0,level 0,B fail-safe hybrid,sub_S2_detected_pct,100,1000,100,100
+exploratory,b: missing PK,0,level 0,B fail-safe hybrid,scan_jaccard_L3,1,1000,1,1
+exploratory,b: missing PK,0,level 0,B fail-safe hybrid,scan_jaccard_L5,1,1000,1,1
+exploratory,b: missing PK,0,level 0,B fail-safe hybrid,wrong_pk_pct,0,1000,0,0
+exploratory,b: missing PK,0,level 0,B fail-safe hybrid,spearman_oss_profile,1,1000,1,1
+exploratory,b: missing PK,0,level 0,C ungated best candidate,sub_S2_detected_pct,100,1000,100,100
+exploratory,b: missing PK,0,level 0,C ungated best candidate,scan_jaccard_L3,1,1000,1,1
+exploratory,b: missing PK,0,level 0,C ungated best candidate,scan_jaccard_L5,0.993,1000,1,1
+exploratory,b: missing PK,0,level 0,C ungated best candidate,wrong_pk_pct,1.08537,1000,0,4.87805
+exploratory,b: missing PK,0,level 0,C ungated best candidate,spearman_oss_profile,0.995154,1000,0.943537,1
+exploratory,b: missing PK,0,level 0,D nominal PK only,sub_S2_detected_pct,100,1000,100,100
+exploratory,b: missing PK,0,level 0,D nominal PK only,scan_jaccard_L3,1,1000,1,1
+exploratory,b: missing PK,0,level 0,D nominal PK only,scan_jaccard_L5,1,1000,1,1
+exploratory,b: missing PK,0,level 0,D nominal PK only,wrong_pk_pct,0,1000,0,0
+exploratory,b: missing PK,0,level 0,D nominal PK only,spearman_oss_profile,1,1000,1,1
+exploratory,b: missing PK,0,level 0,B - D,sub_S2_detected_pct,0,1000,0,0
+exploratory,b: missing PK,0,level 0,B - D,scan_jaccard_L3,0,1000,0,0
+exploratory,b: missing PK,0,level 0,B - D,scan_jaccard_L5,0,1000,0,0
+exploratory,b: missing PK,0,level 0,B - D,wrong_pk_pct,0,1000,0,0
+exploratory,b: missing PK,0,level 0,B - D,spearman_oss_profile,0,1000,0,0
+exploratory,b: missing PK,0,level 0,C - D,sub_S2_detected_pct,0,1000,0,0
+exploratory,b: missing PK,0,level 0,C - D,scan_jaccard_L3,0,1000,0,0
+exploratory,b: missing PK,0,level 0,C - D,scan_jaccard_L5,-0.007,1000,0,0
+exploratory,b: missing PK,0,level 0,C - D,wrong_pk_pct,1.08537,1000,0,4.87805
+exploratory,b: missing PK,0,level 0,C - D,spearman_oss_profile,-0.00484569,1000,-0.0564626,0
+diagnostic bound,b: missing PK,5,missing 5%,A accepted only (diagnostic),sub_S2_detected_pct,0.9,1000,0,0
+diagnostic bound,b: missing PK,5,missing 5%,A accepted only (diagnostic),scan_jaccard_L3,0,1000,0,0
+diagnostic bound,b: missing PK,5,missing 5%,A accepted only (diagnostic),scan_jaccard_L5,0.146007,1000,0,0.25
+diagnostic bound,b: missing PK,5,missing 5%,A accepted only (diagnostic),wrong_pk_pct,1.18682,1000,0,11.1111
+diagnostic bound,b: missing PK,5,missing 5%,A accepted only (diagnostic),spearman_oss_profile,0.196412,1000,-0.0651829,0.328438
+exploratory,b: missing PK,5,missing 5%,B fail-safe hybrid,sub_S2_detected_pct,100,1000,100,100
+exploratory,b: missing PK,5,missing 5%,B fail-safe hybrid,scan_jaccard_L3,0.799567,1000,0.2,1
+exploratory,b: missing PK,5,missing 5%,B fail-safe hybrid,scan_jaccard_L5,0.998,1000,1,1
+exploratory,b: missing PK,5,missing 5%,B fail-safe hybrid,wrong_pk_pct,0.161721,1000,0,1.2987
+exploratory,b: missing PK,5,missing 5%,B fail-safe hybrid,spearman_oss_profile,0.991905,1000,0.959171,1
+exploratory,b: missing PK,5,missing 5%,C ungated best candidate,sub_S2_detected_pct,100,1000,100,100
+exploratory,b: missing PK,5,missing 5%,C ungated best candidate,scan_jaccard_L3,0.824567,1000,0.2,1
+exploratory,b: missing PK,5,missing 5%,C ungated best candidate,scan_jaccard_L5,0.9888,1000,0.666667,1
+exploratory,b: missing PK,5,missing 5%,C ungated best candidate,wrong_pk_pct,5.02214,1000,1.21951,10.9756
+exploratory,b: missing PK,5,missing 5%,C ungated best candidate,spearman_oss_profile,0.967362,1000,0.874517,1
+exploratory,b: missing PK,5,missing 5%,D nominal PK only,sub_S2_detected_pct,100,1000,100,100
+exploratory,b: missing PK,5,missing 5%,D nominal PK only,scan_jaccard_L3,0.827433,1000,0.2,1
+exploratory,b: missing PK,5,missing 5%,D nominal PK only,scan_jaccard_L5,0.998,1000,1,1
+exploratory,b: missing PK,5,missing 5%,D nominal PK only,wrong_pk_pct,0,1000,0,0
+exploratory,b: missing PK,5,missing 5%,D nominal PK only,spearman_oss_profile,0.99069,1000,0.964286,1
+exploratory,b: missing PK,5,missing 5%,B - D,sub_S2_detected_pct,0,1000,0,0
+exploratory,b: missing PK,5,missing 5%,B - D,scan_jaccard_L3,-0.0278667,1000,-0.5,0
+exploratory,b: missing PK,5,missing 5%,B - D,scan_jaccard_L5,0,1000,0,0
+exploratory,b: missing PK,5,missing 5%,B - D,wrong_pk_pct,0.161721,1000,0,1.2987
+exploratory,b: missing PK,5,missing 5%,B - D,spearman_oss_profile,0.00121489,1000,-0.014881,0.0179011
+exploratory,b: missing PK,5,missing 5%,C - D,sub_S2_detected_pct,0,1000,0,0
+exploratory,b: missing PK,5,missing 5%,C - D,scan_jaccard_L3,-0.00286667,1000,-0.5,0.3
+exploratory,b: missing PK,5,missing 5%,C - D,scan_jaccard_L5,-0.0092,1000,-0.333333,0
+exploratory,b: missing PK,5,missing 5%,C - D,wrong_pk_pct,5.02214,1000,1.21951,10.9756
+exploratory,b: missing PK,5,missing 5%,C - D,spearman_oss_profile,-0.0233281,1000,-0.109116,0.0105654
+diagnostic bound,b: missing PK,10,missing 10%,A accepted only (diagnostic),sub_S2_detected_pct,0.6,1000,0,0
+diagnostic bound,b: missing PK,10,missing 10%,A accepted only (diagnostic),scan_jaccard_L3,0,1000,0,0
+diagnostic bound,b: missing PK,10,missing 10%,A accepted only (diagnostic),scan_jaccard_L5,0.143164,1000,0,0.2
+diagnostic bound,b: missing PK,10,missing 10%,A accepted only (diagnostic),wrong_pk_pct,2.22649,1000,0,14.2857
+diagnostic bound,b: missing PK,10,missing 10%,A accepted only (diagnostic),spearman_oss_profile,0.195943,1000,-0.0648204,0.32691
+exploratory,b: missing PK,10,missing 10%,B fail-safe hybrid,sub_S2_detected_pct,100,1000,100,100
+exploratory,b: missing PK,10,missing 10%,B fail-safe hybrid,scan_jaccard_L3,0.680033,1000,0.2,1
+exploratory,b: missing PK,10,missing 10%,B fail-safe hybrid,scan_jaccard_L5,0.9914,1000,0.8,1
+exploratory,b: missing PK,10,missing 10%,B fail-safe hybrid,wrong_pk_pct,0.321753,1000,0,1.40845
+exploratory,b: missing PK,10,missing 10%,B fail-safe hybrid,spearman_oss_profile,0.984026,1000,0.930718,1
+exploratory,b: missing PK,10,missing 10%,C ungated best candidate,sub_S2_detected_pct,98.2,1000,100,100
+exploratory,b: missing PK,10,missing 10%,C ungated best candidate,scan_jaccard_L3,0.712567,1000,0.2,1
+exploratory,b: missing PK,10,missing 10%,C ungated best candidate,scan_jaccard_L5,0.9794,1000,0.666667,1
+exploratory,b: missing PK,10,missing 10%,C ungated best candidate,wrong_pk_pct,8.91712,1000,2.43902,15.8537
+exploratory,b: missing PK,10,missing 10%,C ungated best candidate,spearman_oss_profile,0.936827,1000,0.810085,0.997037
+exploratory,b: missing PK,10,missing 10%,D nominal PK only,sub_S2_detected_pct,100,1000,100,100
+exploratory,b: missing PK,10,missing 10%,D nominal PK only,scan_jaccard_L3,0.738733,1000,0.2,1
+exploratory,b: missing PK,10,missing 10%,D nominal PK only,scan_jaccard_L5,0.9926,1000,0.8,1
+exploratory,b: missing PK,10,missing 10%,D nominal PK only,wrong_pk_pct,0,1000,0,0
+exploratory,b: missing PK,10,missing 10%,D nominal PK only,spearman_oss_profile,0.981974,1000,0.944306,1
+exploratory,b: missing PK,10,missing 10%,B - D,sub_S2_detected_pct,0,1000,0,0
+exploratory,b: missing PK,10,missing 10%,B - D,scan_jaccard_L3,-0.0587,1000,-0.5,0
+exploratory,b: missing PK,10,missing 10%,B - D,scan_jaccard_L5,-0.0012,1000,0,0
+exploratory,b: missing PK,10,missing 10%,B - D,wrong_pk_pct,0.321753,1000,0,1.40845
+exploratory,b: missing PK,10,missing 10%,B - D,spearman_oss_profile,0.00205252,1000,-0.0334744,0.0298163
+exploratory,b: missing PK,10,missing 10%,C - D,sub_S2_detected_pct,-1.8,1000,0,0
+exploratory,b: missing PK,10,missing 10%,C - D,scan_jaccard_L3,-0.0261667,1000,-0.5,0.3125
+exploratory,b: missing PK,10,missing 10%,C - D,scan_jaccard_L5,-0.0132,1000,-0.333333,0
+exploratory,b: missing PK,10,missing 10%,C - D,wrong_pk_pct,8.91712,1000,2.43902,15.8537
+exploratory,b: missing PK,10,missing 10%,C - D,spearman_oss_profile,-0.0451464,1000,-0.157172,0.0149039

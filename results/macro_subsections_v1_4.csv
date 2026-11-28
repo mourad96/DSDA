@@ -1,0 +1,40 @@
+label,subsection,pk_range,km,statistic,value
+confirmatory,sub-S1,PK 27-31,5,N,8
+confirmatory,sub-S1,PK 27-31,5,E,3.01809
+confirmatory,sub-S1,PK 27-31,5,mu,27.4128
+confirmatory,sub-S1,PK 27-31,5,Ta,2.65068
+confirmatory,sub-S1,PK 27-31,5,Tc,12.0989
+confirmatory,sub-S1,PK 27-31,5,LCB,1.14438
+confirmatory,sub-S1,PK 27-31,5,UCB,5.2229
+confirmatory,sub-S1,PK 27-31,5,p,8.91273e-07
+confirmatory,sub-S1,PK 27-31,5,p_bonf,2.67382e-06
+confirmatory,sub-S1,PK 27-31,5,detected,False
+confirmatory,sub-S1,PK 27-31,5,deficit,True
+confirmatory,sub-S1,PK 27-31,5,rank,3
+confirmatory,sub-S1,PK 27-31,5,LCB > Tc,False
+confirmatory,sub-S2,PK 32-36,5,N,44
+confirmatory,sub-S2,PK 32-36,5,E,2.76745
+confirmatory,sub-S2,PK 32-36,5,mu,25.1362
+confirmatory,sub-S2,PK 32-36,5,Ta,15.8991
+confirmatory,sub-S2,PK 32-36,5,Tc,12.2403
+confirmatory,sub-S2,PK 32-36,5,LCB,11.5523
+confirmatory,sub-S2,PK 32-36,5,UCB,21.3438
+confirmatory,sub-S2,PK 32-36,5,p,1.8654e-05
+confirmatory,sub-S2,PK 32-36,5,p_bonf,5.59619e-05
+confirmatory,sub-S2,PK 32-36,5,detected,True
+confirmatory,sub-S2,PK 32-36,5,deficit,False
+confirmatory,sub-S2,PK 32-36,5,rank,1
+confirmatory,sub-S2,PK 32-36,5,LCB > Tc,False
+confirmatory,sub-S3,PK 37-42,6,N,30
+confirmatory,sub-S3,PK 37-42,6,E,3.24249
+confirmatory,sub-S3,PK 37-42,6,mu,29.451
+confirmatory,sub-S3,PK 37-42,6,Ta,9.25214
+confirmatory,sub-S3,PK 37-42,6,Tc,11.987
+confirmatory,sub-S3,PK 37-42,6,LCB,6.24238
+confirmatory,sub-S3,PK 37-42,6,UCB,13.208
+confirmatory,sub-S3,PK 37-42,6,p,0.908663
+confirmatory,sub-S3,PK 37-42,6,p_bonf,1
+confirmatory,sub-S3,PK 37-42,6,detected,False
+confirmatory,sub-S3,PK 37-42,6,deficit,False
+confirmatory,sub-S3,PK 37-42,6,rank,2
+confirmatory,sub-S3,PK 37-42,6,LCB > Tc,False

@@ -1,0 +1,28 @@
+axis,level_pct,policy,metric,mean,p2_5,p97_5,replicates_defined
+a: PK shift,0,B fail-safe hybrid,sub_S2_detected_pct,100,100,100,1000
+a: PK shift,0,C ungated best candidate,sub_S2_detected_pct,100,100,100,1000
+a: PK shift,0,D nominal PK only,sub_S2_detected_pct,100,100,100,1000
+a: PK shift,5,B fail-safe hybrid,sub_S2_detected_pct,100,100,100,1000
+a: PK shift,5,C ungated best candidate,sub_S2_detected_pct,100,100,100,1000
+a: PK shift,5,D nominal PK only,sub_S2_detected_pct,100,100,100,1000
+a: PK shift,10,B fail-safe hybrid,sub_S2_detected_pct,100,100,100,1000
+a: PK shift,10,C ungated best candidate,sub_S2_detected_pct,100,100,100,1000
+a: PK shift,10,D nominal PK only,sub_S2_detected_pct,100,100,100,1000
+a: PK shift,15,B fail-safe hybrid,sub_S2_detected_pct,100,100,100,1000
+a: PK shift,15,C ungated best candidate,sub_S2_detected_pct,100,100,100,1000
+a: PK shift,15,D nominal PK only,sub_S2_detected_pct,100,100,100,1000
+a: PK shift,20,B fail-safe hybrid,sub_S2_detected_pct,100,100,100,1000
+a: PK shift,20,C ungated best candidate,sub_S2_detected_pct,100,100,100,1000
+a: PK shift,20,D nominal PK only,sub_S2_detected_pct,100,100,100,1000
+b: missing PK,0,A accepted only (diagnostic),sub_S2_detected_pct,1.3,0,0,1000
+b: missing PK,0,B fail-safe hybrid,sub_S2_detected_pct,100,100,100,1000
+b: missing PK,0,C ungated best candidate,sub_S2_detected_pct,100,100,100,1000
+b: missing PK,0,D nominal PK only,sub_S2_detected_pct,100,100,100,1000
+b: missing PK,5,A accepted only (diagnostic),sub_S2_detected_pct,0.9,0,0,1000
+b: missing PK,5,B fail-safe hybrid,sub_S2_detected_pct,100,100,100,1000
+b: missing PK,5,C ungated best candidate,sub_S2_detected_pct,100,100,100,1000
+b: missing PK,5,D nominal PK only,sub_S2_detected_pct,100,100,100,1000
+b: missing PK,10,A accepted only (diagnostic),sub_S2_detected_pct,0.6,0,0,1000
+b: missing PK,10,B fail-safe hybrid,sub_S2_detected_pct,100,100,100,1000
+b: missing PK,10,C ungated best candidate,sub_S2_detected_pct,98.2,100,100,1000
+b: missing PK,10,D nominal PK only,sub_S2_detected_pct,100,100,100,1000

@@ -1,0 +1,118 @@
+{
+  "protocol_version": "1.4",
+  "run_started_utc": "2026-11-28T19:41:23+00:00",
+  "run_finished_utc": "2026-11-28T19:51:52+00:00",
+  "code_commit": "71dc18c5f9f6b054320b2ff533ba3fd69fe84622",
+  "working_tree_clean": true,
+  "steps": [
+    {
+      "step": "scripts/registry_v14.py",
+      "exit_code": 0
+    },
+    {
+      "step": "scripts/end_to_end_v14.py",
+      "exit_code": 0
+    },
+    {
+      "step": "scripts/dose_response_v14.py",
+      "exit_code": 0
+    },
+    {
+      "step": "scripts/hectometric_v14.py",
+      "exit_code": 0
+    },
+    {
+      "step": "scripts/figures_v14.py",
+      "exit_code": 0
+    },
+    {
+      "step": "scripts/checks_v14.py",
+      "exit_code": 0
+    },
+    {
+      "step": "scripts/concordance_v14.py",
+      "exit_code": 0
+    },
+    {
+      "step": "scripts/anonymity_audit_v14.py",
+      "exit_code": 0
+    }
+  ],
+  "base_seed": 2026,
+  "replicates": 1000,
+  "null_draws": 10000,
+  "oss_scan_draws_in_loops": 2000,
+  "holdout_bootstrap": 2000,
+  "oss_rate_ratio_bootstrap": 10000,
+  "frozen_parameters": {
+    "weights": [
+      0.5,
+      0.375,
+      0.125
+    ],
+    "sigma_m": 150,
+    "r_max_m": 500,
+    "gate_cs": 0.85
+  },
+  "data_sha256": {
+    "data/rr27_82_anonymized.csv": "d3af46b958408c90f8fce392fe3b26a91198488af09affe3a977cca243b29c85",
+    "data/osm/rr27_corridor_2026-11-23.json.gz": "93dad12675ebf370b30edb80d5fc82c07c62ceb6d86fe36f94ddb6b305c32182"
+  },
+  "scripts_sha256": {
+    "scripts/testbed_v13.py": "5efa2a843a04800826b811789136b1feedfbfb4c7125d0f66396ba291ecdfd58",
+    "scripts/sensitivity_sigma_cs.py": "1e531fac245d3ee8c494225ac84a05aaa1e9ee4655795934a61a94678a80a41d",
+    "scripts/end_to_end_hrrs.py": "b5299f937c47cd2642851461ab42d660f8f23f4a2cdb9a11b2999f5776a6e3ca",
+    "scripts/hrrs_stage2_audit.py": "4db38700b11a7e20f4bcc9e614cbf868bde03bc4b37fda230867134b11fbddc2",
+    "scripts/registry_v14.py": "168aa813732bdc39872a4489b1bd476a8a1e077f477204437c7abe1e542eb3aa",
+    "scripts/end_to_end_v14.py": "52747077222a39ac55f04ee27e61b92f74e2d718c103b550b11de2cf33346218",
+    "scripts/dose_response_v14.py": "b9e84c281d92b7876ff33a6dad9c1746f9fefef7090b62ce782d9c987f5ebd4b",
+    "scripts/hectometric_v14.py": "b3b3b58160ba5d9c62c05579f2ee4732d7eb73ea84fb3492dd1d6c91a5e67136",
+    "scripts/figures_v14.py": "1380df538a7eafbf149907cc1bbd947abd06af3f1926399495b2f97947108a97",
+    "scripts/checks_v14.py": "667654ee2483eed9ffb736d759d734582edff606ce20385a4388254d53cecd7e",
+    "scripts/concordance_v14.py": "10da2661e5bccc6c8fac50ea9488e4445ef89503c9ca9d5393793db31a89bebe",
+    "scripts/anonymity_audit_v14.py": "61d9216e6e16cea3adf90456c81ff3ab942f261afa2f406842c3f97c07412d2e",
+    "scripts/common_v14.py": "d0617813d982bb923563e5be8f418e40c828d34c140dfa14c08a0572dcdf2622",
+    "scripts/sim_v14.py": "aa828aa98a30000fb56ac23daf0d4bf951aa831901dc64021fe8f5c24074aa84",
+    "dsda/hrrs_v14.py": "7831d118e923bb8a2e0f7afe23dfc6dfb20fc110c9fb552e92fa2cf8f659e84d",
+    "dsda/hrrs.py": "dc82f4fac2919db1b07e6bd73211dfd53c9c4438c15048ffa4cbf5e2a62b4e27"
+  },
+  "outputs_sha256": {
+    "results/macro_subsections_v1_4.csv": "395cf54e027c6bfb7f498708e87f0da2d8b7ee5ef4771b17386ce481f67c3d42",
+    "results/scan_tier1_v1_4.csv": "814a521aed66b57a8a2b2f9fd8bf4829c63554e804bc60c9ab05044b6c81db6a",
+    "results/holdout_v1_4.csv": "af48797c0c4823cb70df754c9ab2192ad98468adab899945292a2041defcfce7",
+    "results/nonstationarity_v1_4.csv": "8e291b8f38ed8cc89a4717c84a33672e84437f198b43ea5d8ccae4fed0555772",
+    "results/end_to_end_hrrs_v1_4.csv": "8dcc7706ab91adbdc797e4083e0f610ea9aadb9edc3608cdceedd5462ef26a64",
+    "results/dose_response_v1_4.csv": "e36c4614b0fc20f1d46ca2980a22ad70c61507f5f682bae3c93c4530b1380237",
+    "results/hectometric_v1_4.csv": "37190e9a0360c76b473c44b3e90e71547e58614ce76069779e62dbed57a7ed09",
+    "results/checks_v1_4.csv": "6c4657fcb54988904fc7bf484dfa0d6f663a9fdb1f1e8ed8ff6192a362019471",
+    "results/concordance_v1_4.csv": "bd6fd64258f0b394af706abfe9a5eb934e3965d197592427a357fea4ad5091c5",
+    "results/anonymity_audit_v1_4.csv": "6ac5c09cd2a73dcecd63ad772d2ae91b65de7cd8db7e5eab6d9ce99ded099e5c"
+  },
+  "figures_sha256": {
+    "figures/v1_4/fig_v14_dose_scan_jaccard_L3.csv": "bfa58b76307207fceda4f5ddcdee1fd91bee839fe102657f267ef028e443e335",
+    "figures/v1_4/fig_v14_dose_scan_jaccard_L3.png": "92dcd7550553e018077501462fdb5bbc01a25b2b96d90396e804148b33683a01",
+    "figures/v1_4/fig_v14_dose_scan_jaccard_L5.csv": "a4570a7d052c45e085b0f16a3cd950d38ec07e07ca4b58f22c191f7d260da3fa",
+    "figures/v1_4/fig_v14_dose_scan_jaccard_L5.png": "ff74d9e56578bee7b1d7fdb8741b069117567c164f175d7ffc98648d2d5d0e9b",
+    "figures/v1_4/fig_v14_dose_spearman_oss_profile.csv": "fd63bb208ede98f054742d36bd3dd96d3783f122bc5c51b6c09ce0aac606d9b2",
+    "figures/v1_4/fig_v14_dose_spearman_oss_profile.png": "d52183ab32b8fe5ef8db133cbe6cd7495190529e1cf13e2cfb5239bc56f4bc53",
+    "figures/v1_4/fig_v14_dose_sub_S2_detected_pct.csv": "34dc78bc67c61e2e3171cc127c07bca210d4f4aa3bf37e567ce26f3a022a44d7",
+    "figures/v1_4/fig_v14_dose_sub_S2_detected_pct.png": "599407113f404ccef2e495c0e6094c3b568504d35206fceaaaf90814d8e652f7",
+    "figures/v1_4/fig_v14_dose_wrong_pk_pct.csv": "cd4ae7f4bf40bf472723d097a91222aea3884cc73c708a39aeb525f9e691a157",
+    "figures/v1_4/fig_v14_dose_wrong_pk_pct.png": "733d2dbc66e15a9905e4a7f8442bded52e554b696d737aa41f362f6ebf2373cc",
+    "figures/v1_4/fig_v14_hectometric.csv": "ac30621e2c10292be2e167201f1faf801009c910f8548b30e12fa531db863b9d",
+    "figures/v1_4/fig_v14_hectometric.png": "f2dfc4d8e604e44b5c5fa5831012eed0bf104feb787ec65a8274fc4271fa0031",
+    "figures/v1_4/fig_v14_holdout.csv": "78637b5aad60504286f2d3e7e30dbfe23ee4cd34980bda2cab93c622542fcb5b",
+    "figures/v1_4/fig_v14_holdout.png": "c81a4c79a5ecd2891b9f2f89a29f415a2c29ce840c98b4f0c016a0734b65c082",
+    "figures/v1_4/fig_v14_paired_differences.csv": "a281ea4650749e31158001ea787074890a26e7f0d5ef7f58795363dc379ff0ec",
+    "figures/v1_4/fig_v14_paired_differences.png": "c2c042692d8caa1ebe097484523915b49f47598b67d111d1f3d780c1c05e179f",
+    "figures/v1_4/fig_v14_registry_profile.csv": "da8fcf0bc59004cb834e48b28d4c38a99c55dd88ae7bc80201c2f0eb910df7d4",
+    "figures/v1_4/fig_v14_registry_profile.png": "7800075773b418ba02147f0f646a1bbb0472a832482260db340c3957ee396ccd"
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "pandas": "3.0.5",
+    "matplotlib": "3.11.2"
+  }
+}

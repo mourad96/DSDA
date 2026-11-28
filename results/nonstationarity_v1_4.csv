@@ -1,0 +1,49 @@
+label,zone,variable,analysis,statistic,value
+exploratory,corridor PK 27-42,crashes,quasi-Poisson trend,annual IRR,0.882354
+exploratory,corridor PK 27-42,crashes,quasi-Poisson trend,IRR 95% low,0.794901
+exploratory,corridor PK 27-42,crashes,quasi-Poisson trend,IRR 95% high,0.979428
+exploratory,corridor PK 27-42,crashes,quasi-Poisson trend,"p (t, df = 7)",0.025205
+exploratory,corridor PK 27-42,crashes,quasi-Poisson trend,phi_hat,0.610694
+exploratory,corridor PK 27-42,crashes,quasi-Poisson trend,phi used,1
+exploratory,corridor PK 27-42,crashes,annual series,2007..2015,15 14 7 10 10 8 9 3 6
+exploratory,corridor PK 27-42,OSS,quasi-Poisson trend,annual IRR,0.960354
+exploratory,corridor PK 27-42,OSS,quasi-Poisson trend,IRR 95% low,0.803612
+exploratory,corridor PK 27-42,OSS,quasi-Poisson trend,IRR 95% high,1.14767
+exploratory,corridor PK 27-42,OSS,quasi-Poisson trend,"p (t, df = 7)",0.608004
+exploratory,corridor PK 27-42,OSS,quasi-Poisson trend,phi_hat,20.6813
+exploratory,corridor PK 27-42,OSS,quasi-Poisson trend,phi used,20.6813
+exploratory,corridor PK 27-42,OSS,annual series,2007..2015,64 105 12 53 65 118 43 64 26
+exploratory,corridor PK 27-42,crashes,rate ratio 2012-2015 / 2007-2011,crashes 2007-2011,56
+exploratory,corridor PK 27-42,crashes,rate ratio 2012-2015 / 2007-2011,crashes 2012-2015,26
+exploratory,corridor PK 27-42,crashes,rate ratio 2012-2015 / 2007-2011,RR,0.580357
+exploratory,corridor PK 27-42,crashes,rate ratio 2012-2015 / 2007-2011,RR 95% low (exact),0.349801
+exploratory,corridor PK 27-42,crashes,rate ratio 2012-2015 / 2007-2011,RR 95% high (exact),0.939741
+exploratory,corridor PK 27-42,OSS,rate ratio 2012-2015 / 2007-2011,OSS 2007-2011,299
+exploratory,corridor PK 27-42,OSS,rate ratio 2012-2015 / 2007-2011,OSS 2012-2015,251
+exploratory,corridor PK 27-42,OSS,rate ratio 2012-2015 / 2007-2011,RR,1.04933
+exploratory,corridor PK 27-42,OSS,rate ratio 2012-2015 / 2007-2011,RR 95% low (crash bootstrap),0.562149
+exploratory,corridor PK 27-42,OSS,rate ratio 2012-2015 / 2007-2011,RR 95% high (crash bootstrap),1.81403
+exploratory,PK 33-35,crashes,quasi-Poisson trend,annual IRR,0.800187
+exploratory,PK 33-35,crashes,quasi-Poisson trend,IRR 95% low,0.671358
+exploratory,PK 33-35,crashes,quasi-Poisson trend,IRR 95% high,0.953738
+exploratory,PK 33-35,crashes,quasi-Poisson trend,"p (t, df = 7)",0.019867
+exploratory,PK 33-35,crashes,quasi-Poisson trend,phi_hat,0.441642
+exploratory,PK 33-35,crashes,quasi-Poisson trend,phi used,1
+exploratory,PK 33-35,crashes,annual series,2007..2015,8 6 4 4 3 4 2 0 2
+exploratory,PK 33-35,OSS,quasi-Poisson trend,annual IRR,0.893902
+exploratory,PK 33-35,OSS,quasi-Poisson trend,IRR 95% low,0.655744
+exploratory,PK 33-35,OSS,quasi-Poisson trend,IRR 95% high,1.21855
+exploratory,PK 33-35,OSS,quasi-Poisson trend,"p (t, df = 7)",0.420323
+exploratory,PK 33-35,OSS,quasi-Poisson trend,phi_hat,27.5208
+exploratory,PK 33-35,OSS,quasi-Poisson trend,phi used,27.5208
+exploratory,PK 33-35,OSS,annual series,2007..2015,42 40 7 24 42 80 6 0 12
+exploratory,PK 33-35,crashes,rate ratio 2012-2015 / 2007-2011,crashes 2007-2011,25
+exploratory,PK 33-35,crashes,rate ratio 2012-2015 / 2007-2011,crashes 2012-2015,8
+exploratory,PK 33-35,crashes,rate ratio 2012-2015 / 2007-2011,RR,0.4
+exploratory,PK 33-35,crashes,rate ratio 2012-2015 / 2007-2011,RR 95% low (exact),0.155953
+exploratory,PK 33-35,crashes,rate ratio 2012-2015 / 2007-2011,RR 95% high (exact),0.914837
+exploratory,PK 33-35,OSS,rate ratio 2012-2015 / 2007-2011,OSS 2007-2011,155
+exploratory,PK 33-35,OSS,rate ratio 2012-2015 / 2007-2011,OSS 2012-2015,98
+exploratory,PK 33-35,OSS,rate ratio 2012-2015 / 2007-2011,RR,0.790323
+exploratory,PK 33-35,OSS,rate ratio 2012-2015 / 2007-2011,RR 95% low (crash bootstrap),0.252805
+exploratory,PK 33-35,OSS,rate ratio 2012-2015 / 2007-2011,RR 95% high (crash bootstrap),1.77539

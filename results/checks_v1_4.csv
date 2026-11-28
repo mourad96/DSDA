@@ -1,0 +1,38 @@
+point,item,expected,computed,abs_diff_unrounded,abs_diff_rounded,tolerance,pass,note
+5,sub-S2 N,44,44,0,0,0.02,True,
+5,sub-S2 mu,25.14,25.1362,0.0038,0,0.02,True,
+5,sub-S2 Tc,12.24,12.2403,0.0003,0,0.02,True,
+5,sub-S2 LCB95,11.55,11.5523,0.0023,0,0.02,True,
+5,sub-S2 p_Bonf,5.60e-5,5.59619e-05,0.00381,0,0.02,True,
+5,sub-S1 N,8,8,0,0,0.02,True,
+5,sub-S1 mu,27.41,27.4128,0.0028,0,0.02,True,
+5,sub-S1 p_Bonf,2.67e-6,2.67382e-06,0.00382,0,0.02,True,
+5,sub-S3 N,30,30,0,0,0.02,True,
+5,sub-S3 mu,29.45,29.451,0.001,0,0.02,True,
+5,sub-S3 p_Bonf,1.00,1,0,0,0.02,True,
+8,corridor PK 27-42: RR,0.580,0.580357,0.000357,0,0.02,True,
+8,corridor PK 27-42: RR 95% low (exact),0.350,0.349801,0.000199,0,0.02,True,
+8,corridor PK 27-42: RR 95% high (exact),0.940,0.939741,0.000259,0,0.02,True,
+8,PK 33-35: RR,0.400,0.4,0,0,0.02,True,
+8,PK 33-35: RR 95% low (exact),0.156,0.155953,4.7e-05,0,0.02,True,
+8,PK 33-35: RR 95% high (exact),0.915,0.914837,0.000163,0,0.02,True,
+6,"windows, 1km, L_max 5 km",70,70,0,0,0.02,True,
+6,"windows, 500m, L_max 3 km",177,177,0,0,0.02,True,
+6,"windows, 500m, L_max 5 km",275,275,0,0,0.02,True,
+6,"windows, 100m, L_max 1.0 km",1555,1555,0,0,0.02,True,
+6,registry scan L_max 5 km: LLR equals the v1.3 audit,20.2,20.2,0,0,0.02,True,v1.3 most likely cluster PK 33-37
+3,"analytic gate bound, sigma 50 m",50.5,50.5384,0.0384,0,0.05,True,
+3,"accepted anchor distance within the gate bound, sigma 50 m",<= 50.5,50.4546,,,,True,largest 97.5th percentile over scenarios of the per-replicate maximum
+3,"analytic gate bound, sigma 150 m",151.6,151.615,0.015,0,0.05,True,
+3,"accepted anchor distance within the gate bound, sigma 150 m",<= 151.6,150.816,,,,True,largest 97.5th percentile over scenarios of the per-replicate maximum
+3,S0 half-km accuracy of the hectometric nominal PK (%),90.1,90.1085,0.0085,0,0.2,True,"approximate control (Monte Carlo over 1,000 x 82 positions), tolerance 0.2"
+3,S0 mean recording error of the hectometric post (m),25.0,24.7795,0.2205,0.2,0.5,True,theoretical mean 25.0 m; Euclidean distance on a curved axis is slightly shorter
+9,"S1 accepted, mean",10.1,10.07,0.03,0,0.02,True,
+9,"S1 accepted, 2.5th percentile",5.0,5,0,0,0.02,True,
+9,"S1 accepted, 97.5th percentile",15.0,15,0,0,0.02,True,
+9,S1 conditional median (m),108.7,108.721,0.0210089,0,0.02,True,
+9,S1 inclusive error (m),458.2,458.157,0.0426977,0,0.02,True,
+9,S1 Policy B mean error (m),285.9,285.919,0.0193282,0,0.02,True,
+9,S1 nominal PK inclusive error (m),286.7,286.658,0.0417613,0,0.02,True,
+9,"v1.4 simulation path reproduces the v1.3 DSDA decisions on S1 (1,000 x 82)",True,True,,,,True,"scores, selected PK and reported PK compared record by record"
+1,records with a PK moved to another kilometre by policy B (max over scenarios),0,0,,,,True,

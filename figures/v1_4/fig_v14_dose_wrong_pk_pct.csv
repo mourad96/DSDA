@@ -1,0 +1,28 @@
+axis,level_pct,policy,metric,mean,p2_5,p97_5,replicates_defined
+a: PK shift,0,B fail-safe hybrid,wrong_pk_pct,0,0,0,1000
+a: PK shift,0,C ungated best candidate,wrong_pk_pct,1.08537,0,4.87805,1000
+a: PK shift,0,D nominal PK only,wrong_pk_pct,0,0,0,1000
+a: PK shift,5,B fail-safe hybrid,wrong_pk_pct,4.78516,1.21951,9.7561,1000
+a: PK shift,5,C ungated best candidate,wrong_pk_pct,5.81718,1.21951,10.9756,1000
+a: PK shift,5,D nominal PK only,wrong_pk_pct,4.78516,1.21951,9.7561,1000
+a: PK shift,10,B fail-safe hybrid,wrong_pk_pct,9.46214,3.65854,16.0494,1000
+a: PK shift,10,C ungated best candidate,wrong_pk_pct,10.4488,4.84985,17.284,1000
+a: PK shift,10,D nominal PK only,wrong_pk_pct,9.46214,3.65854,16.0494,1000
+a: PK shift,15,B fail-safe hybrid,wrong_pk_pct,14.3514,7.31707,22.2222,1000
+a: PK shift,15,C ungated best candidate,wrong_pk_pct,15.2676,7.40741,23.1707,1000
+a: PK shift,15,D nominal PK only,wrong_pk_pct,14.3514,7.31707,22.2222,1000
+a: PK shift,20,B fail-safe hybrid,wrong_pk_pct,19.2573,10.9756,28.0488,1000
+a: PK shift,20,C ungated best candidate,wrong_pk_pct,20.1203,11.1111,28.763,1000
+a: PK shift,20,D nominal PK only,wrong_pk_pct,19.2573,10.9756,28.0488,1000
+b: missing PK,0,A accepted only (diagnostic),wrong_pk_pct,0,0,0,1000
+b: missing PK,0,B fail-safe hybrid,wrong_pk_pct,0,0,0,1000
+b: missing PK,0,C ungated best candidate,wrong_pk_pct,1.08537,0,4.87805,1000
+b: missing PK,0,D nominal PK only,wrong_pk_pct,0,0,0,1000
+b: missing PK,5,A accepted only (diagnostic),wrong_pk_pct,1.18682,0,11.1111,1000
+b: missing PK,5,B fail-safe hybrid,wrong_pk_pct,0.161721,0,1.2987,1000
+b: missing PK,5,C ungated best candidate,wrong_pk_pct,5.02214,1.21951,10.9756,1000
+b: missing PK,5,D nominal PK only,wrong_pk_pct,0,0,0,1000
+b: missing PK,10,A accepted only (diagnostic),wrong_pk_pct,2.22649,0,14.2857,1000
+b: missing PK,10,B fail-safe hybrid,wrong_pk_pct,0.321753,0,1.40845,1000
+b: missing PK,10,C ungated best candidate,wrong_pk_pct,8.91712,2.43902,15.8537,1000
+b: missing PK,10,D nominal PK only,wrong_pk_pct,0,0,0,1000

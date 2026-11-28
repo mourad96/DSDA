@@ -1,0 +1,55 @@
+scenario,sigma_m,r_max_m,policy,metric,mean,p2_5,p97_5,replicates_defined
+S0,50,150,B fail-safe hybrid,jaccard_500m_L3,0.857826,0.373958,1,1000
+S0,50,150,B fail-safe hybrid,recall_at_4km_500m,0.890625,0.75,1,1000
+S0,50,150,B fail-safe hybrid,half_km_accuracy_pct,91.4012,85.3659,97.561,1000
+S0,50,150,C ungated best candidate,jaccard_500m_L3,0.565597,0,1,1000
+S0,50,150,C ungated best candidate,recall_at_4km_500m,0.741625,0.5,0.875,1000
+S0,50,150,C ungated best candidate,half_km_accuracy_pct,69.7805,59.7561,78.0488,1000
+S0,50,150,D hectometric nominal PK,jaccard_500m_L3,0.857826,0.373958,1,1000
+S0,50,150,D hectometric nominal PK,recall_at_4km_500m,0.87175,0.75,1,1000
+S0,50,150,D hectometric nominal PK,half_km_accuracy_pct,90.1085,82.9268,96.3415,1000
+S0,150,500,B fail-safe hybrid,jaccard_500m_L3,0.860241,0.375,1,1000
+S0,150,500,B fail-safe hybrid,recall_at_4km_500m,0.888375,0.75,1,1000
+S0,150,500,B fail-safe hybrid,half_km_accuracy_pct,90.839,84.1463,96.3415,1000
+S0,150,500,C ungated best candidate,jaccard_500m_L3,0.693175,0.221667,1,1000
+S0,150,500,C ungated best candidate,recall_at_4km_500m,0.785875,0.625,1,1000
+S0,150,500,C ungated best candidate,half_km_accuracy_pct,79.8317,71.9512,86.6159,1000
+S0,150,500,D hectometric nominal PK,jaccard_500m_L3,0.857826,0.373958,1,1000
+S0,150,500,D hectometric nominal PK,recall_at_4km_500m,0.87175,0.75,1,1000
+S0,150,500,D hectometric nominal PK,half_km_accuracy_pct,90.1085,82.9268,96.3415,1000
+S1,50,150,B fail-safe hybrid,jaccard_500m_L3,0.819923,0.285714,1,1000
+S1,50,150,B fail-safe hybrid,recall_at_4km_500m,0.8605,0.625,1,1000
+S1,50,150,B fail-safe hybrid,half_km_accuracy_pct,86.572,79.2683,93.9024,1000
+S1,50,150,C ungated best candidate,jaccard_500m_L3,0.519376,0,1,1000
+S1,50,150,C ungated best candidate,recall_at_4km_500m,0.705875,0.5,0.875,1000
+S1,50,150,C ungated best candidate,half_km_accuracy_pct,66.8341,57.3171,75.6098,1000
+S1,50,150,D hectometric nominal PK,jaccard_500m_L3,0.8178,0.333333,1,1000
+S1,50,150,D hectometric nominal PK,recall_at_4km_500m,0.850125,0.625,1,1000
+S1,50,150,D hectometric nominal PK,half_km_accuracy_pct,85.1012,76.8293,92.6829,1000
+S1,150,500,B fail-safe hybrid,jaccard_500m_L3,0.820977,0.285714,1,1000
+S1,150,500,B fail-safe hybrid,recall_at_4km_500m,0.85975,0.625,1,1000
+S1,150,500,B fail-safe hybrid,half_km_accuracy_pct,86.3146,78.0488,93.9024,1000
+S1,150,500,C ungated best candidate,jaccard_500m_L3,0.674354,0.166667,1,1000
+S1,150,500,C ungated best candidate,recall_at_4km_500m,0.751,0.5,1,1000
+S1,150,500,C ungated best candidate,half_km_accuracy_pct,77.3439,69.4817,85.3659,1000
+S1,150,500,D hectometric nominal PK,jaccard_500m_L3,0.8178,0.333333,1,1000
+S1,150,500,D hectometric nominal PK,recall_at_4km_500m,0.850125,0.625,1,1000
+S1,150,500,D hectometric nominal PK,half_km_accuracy_pct,85.1012,76.8293,92.6829,1000
+S2,50,150,B fail-safe hybrid,jaccard_500m_L3,0.773531,0.222222,1,1000
+S2,50,150,B fail-safe hybrid,recall_at_4km_500m,0.836125,0.625,1,1000
+S2,50,150,B fail-safe hybrid,half_km_accuracy_pct,81.6171,71.9512,90.2439,1000
+S2,50,150,C ungated best candidate,jaccard_500m_L3,0.400458,0,1,1000
+S2,50,150,C ungated best candidate,recall_at_4km_500m,0.657625,0.375,0.875,1000
+S2,50,150,C ungated best candidate,half_km_accuracy_pct,63.6341,53.6585,73.1707,1000
+S2,50,150,D hectometric nominal PK,jaccard_500m_L3,0.768897,0.222222,1,1000
+S2,50,150,D hectometric nominal PK,recall_at_4km_500m,0.832625,0.625,1,1000
+S2,50,150,D hectometric nominal PK,half_km_accuracy_pct,80.2695,70.7317,87.8049,1000
+S2,150,500,B fail-safe hybrid,jaccard_500m_L3,0.776617,0.222222,1,1000
+S2,150,500,B fail-safe hybrid,recall_at_4km_500m,0.835625,0.625,1,1000
+S2,150,500,B fail-safe hybrid,half_km_accuracy_pct,81.5488,71.9512,89.0549,1000
+S2,150,500,C ungated best candidate,jaccard_500m_L3,0.630151,0.108333,1,1000
+S2,150,500,C ungated best candidate,recall_at_4km_500m,0.717,0.5,0.875,1000
+S2,150,500,C ungated best candidate,half_km_accuracy_pct,74.4037,64.6341,82.9268,1000
+S2,150,500,D hectometric nominal PK,jaccard_500m_L3,0.768897,0.222222,1,1000
+S2,150,500,D hectometric nominal PK,recall_at_4km_500m,0.832625,0.625,1,1000
+S2,150,500,D hectometric nominal PK,half_km_accuracy_pct,80.2695,70.7317,87.8049,1000

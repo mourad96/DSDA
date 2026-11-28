@@ -1,0 +1,28 @@
+axis,level_pct,policy,metric,mean,p2_5,p97_5,replicates_defined
+a: PK shift,0,B fail-safe hybrid,spearman_oss_profile,1,1,1,1000
+a: PK shift,0,C ungated best candidate,spearman_oss_profile,0.995154,0.943537,1,1000
+a: PK shift,0,D nominal PK only,spearman_oss_profile,1,1,1,1000
+a: PK shift,5,B fail-safe hybrid,spearman_oss_profile,0.97591,0.887868,1,1000
+a: PK shift,5,C ungated best candidate,spearman_oss_profile,0.971029,0.878057,1,1000
+a: PK shift,5,D nominal PK only,spearman_oss_profile,0.97591,0.887868,1,1000
+a: PK shift,10,B fail-safe hybrid,spearman_oss_profile,0.95523,0.840576,0.997775,1000
+a: PK shift,10,C ungated best candidate,spearman_oss_profile,0.94968,0.831119,0.997775,1000
+a: PK shift,10,D nominal PK only,spearman_oss_profile,0.95523,0.840576,0.997775,1000
+a: PK shift,15,B fail-safe hybrid,spearman_oss_profile,0.932904,0.788326,0.994806,1000
+a: PK shift,15,C ungated best candidate,spearman_oss_profile,0.927129,0.777748,0.994048,1000
+a: PK shift,15,D nominal PK only,spearman_oss_profile,0.932904,0.788326,0.994806,1000
+a: PK shift,20,B fail-safe hybrid,spearman_oss_profile,0.910153,0.751409,0.991102,1000
+a: PK shift,20,C ungated best candidate,spearman_oss_profile,0.903888,0.74079,0.988929,1000
+a: PK shift,20,D nominal PK only,spearman_oss_profile,0.910153,0.751409,0.991102,1000
+b: missing PK,0,A accepted only (diagnostic),spearman_oss_profile,0.195039,-0.0651829,0.328438,1000
+b: missing PK,0,B fail-safe hybrid,spearman_oss_profile,1,1,1,1000
+b: missing PK,0,C ungated best candidate,spearman_oss_profile,0.995154,0.943537,1,1000
+b: missing PK,0,D nominal PK only,spearman_oss_profile,1,1,1,1000
+b: missing PK,5,A accepted only (diagnostic),spearman_oss_profile,0.196412,-0.0651829,0.328438,1000
+b: missing PK,5,B fail-safe hybrid,spearman_oss_profile,0.991905,0.959171,1,1000
+b: missing PK,5,C ungated best candidate,spearman_oss_profile,0.967362,0.874517,1,1000
+b: missing PK,5,D nominal PK only,spearman_oss_profile,0.99069,0.964286,1,1000
+b: missing PK,10,A accepted only (diagnostic),spearman_oss_profile,0.195943,-0.0648204,0.32691,1000
+b: missing PK,10,B fail-safe hybrid,spearman_oss_profile,0.984026,0.930718,1,1000
+b: missing PK,10,C ungated best candidate,spearman_oss_profile,0.936827,0.810085,0.997037,1000
+b: missing PK,10,D nominal PK only,spearman_oss_profile,0.981974,0.944306,1,1000

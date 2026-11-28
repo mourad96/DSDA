@@ -1,0 +1,514 @@
+label,scenario,sigma_m,gate,policy,metric,mean,p2_5,p97_5,replicates_defined
+diagnostic bound,S0,150,0.85,A accepted only (diagnostic),located,13.803,9,18,1000
+diagnostic bound,S0,150,0.85,A accepted only (diagnostic),scan_jaccard_L3,0,0,0,1000
+diagnostic bound,S0,150,0.85,A accepted only (diagnostic),scan_tier1_L3_pct,80.1,0,100,1000
+diagnostic bound,S0,150,0.85,A accepted only (diagnostic),scan_jaccard_L5,0.175043,0,0.2,1000
+diagnostic bound,S0,150,0.85,A accepted only (diagnostic),scan_tier1_L5_pct,79.6,0,100,1000
+diagnostic bound,S0,150,0.85,A accepted only (diagnostic),recall_at_4km,0.197,0,0.25,1000
+diagnostic bound,S0,150,0.85,A accepted only (diagnostic),spearman_oss_profile,0.204557,-0.0427553,0.324552,1000
+diagnostic bound,S0,150,0.85,A accepted only (diagnostic),sub_S2_rank,1.424,1,3,1000
+diagnostic bound,S0,150,0.85,A accepted only (diagnostic),sub_S2_detected_pct,0.2,0,0,1000
+diagnostic bound,S0,150,0.85,A accepted only (diagnostic),fp_sub_S1_or_S3_pct,0,0,0,1000
+diagnostic bound,S0,150,0.85,A accepted only (diagnostic),sub_S1_deficit_pct,0.7,0,0,1000
+diagnostic bound,S0,150,0.85,A accepted only (diagnostic),wrong_pk_pct,0,0,0,1000
+diagnostic bound,S0,150,0.85,A accepted only (diagnostic),wrong_subsection_pct,0,0,0,1000
+diagnostic bound,S0,150,0.85,A accepted only (diagnostic),incl_mean_error_m,138.26,71.889,211.138,1000
+diagnostic bound,S0,150,0.85,A accepted only (diagnostic),incl_p90_error_m,304.064,160.867,413.591,1000
+diagnostic bound,S0,150,0.85,A accepted only (diagnostic),half_km_accuracy_pct,66.0664,41.625,90.9091,1000
+diagnostic bound,S0,150,0.85,A accepted only (diagnostic),accepted,13.803,9,18,1000
+confirmatory,S0,150,0.85,B fail-safe hybrid,located,82,82,82,1000
+confirmatory,S0,150,0.85,B fail-safe hybrid,scan_jaccard_L3,1,1,1,1000
+confirmatory,S0,150,0.85,B fail-safe hybrid,scan_tier1_L3_pct,100,100,100,1000
+confirmatory,S0,150,0.85,B fail-safe hybrid,scan_jaccard_L5,1,1,1,1000
+confirmatory,S0,150,0.85,B fail-safe hybrid,scan_tier1_L5_pct,100,100,100,1000
+confirmatory,S0,150,0.85,B fail-safe hybrid,recall_at_4km,1,1,1,1000
+confirmatory,S0,150,0.85,B fail-safe hybrid,spearman_oss_profile,1,1,1,1000
+confirmatory,S0,150,0.85,B fail-safe hybrid,sub_S2_rank,1,1,1,1000
+confirmatory,S0,150,0.85,B fail-safe hybrid,sub_S2_detected_pct,100,100,100,1000
+confirmatory,S0,150,0.85,B fail-safe hybrid,fp_sub_S1_or_S3_pct,0,0,0,1000
+confirmatory,S0,150,0.85,B fail-safe hybrid,sub_S1_deficit_pct,100,100,100,1000
+confirmatory,S0,150,0.85,B fail-safe hybrid,wrong_pk_pct,0,0,0,1000
+confirmatory,S0,150,0.85,B fail-safe hybrid,wrong_subsection_pct,0,0,0,1000
+confirmatory,S0,150,0.85,B fail-safe hybrid,incl_mean_error_m,246.816,217.882,277.827,1000
+confirmatory,S0,150,0.85,B fail-safe hybrid,incl_p90_error_m,442.574,408.245,471.502,1000
+confirmatory,S0,150,0.85,B fail-safe hybrid,half_km_accuracy_pct,52.7116,48.7805,56.7073,1000
+confirmatory,S0,150,0.85,B fail-safe hybrid,accepted,13.803,9,18,1000
+confirmatory,S0,150,0.85,C ungated best candidate,located,82,82,82,1000
+confirmatory,S0,150,0.85,C ungated best candidate,scan_jaccard_L3,1,1,1,1000
+confirmatory,S0,150,0.85,C ungated best candidate,scan_tier1_L3_pct,100,100,100,1000
+confirmatory,S0,150,0.85,C ungated best candidate,scan_jaccard_L5,0.998333,1,1,1000
+confirmatory,S0,150,0.85,C ungated best candidate,scan_tier1_L5_pct,100,100,100,1000
+confirmatory,S0,150,0.85,C ungated best candidate,recall_at_4km,0.9955,1,1,1000
+confirmatory,S0,150,0.85,C ungated best candidate,spearman_oss_profile,0.995441,0.953232,1,1000
+confirmatory,S0,150,0.85,C ungated best candidate,sub_S2_rank,1,1,1,1000
+confirmatory,S0,150,0.85,C ungated best candidate,sub_S2_detected_pct,100,100,100,1000
+confirmatory,S0,150,0.85,C ungated best candidate,fp_sub_S1_or_S3_pct,0,0,0,1000
+confirmatory,S0,150,0.85,C ungated best candidate,sub_S1_deficit_pct,100,100,100,1000
+confirmatory,S0,150,0.85,C ungated best candidate,wrong_pk_pct,1.31341,0,3.65854,1000
+confirmatory,S0,150,0.85,C ungated best candidate,wrong_subsection_pct,0,0,0,1000
+confirmatory,S0,150,0.85,C ungated best candidate,incl_mean_error_m,247.355,208.642,285.561,1000
+confirmatory,S0,150,0.85,C ungated best candidate,incl_p90_error_m,508.003,425.515,586.894,1000
+confirmatory,S0,150,0.85,C ungated best candidate,half_km_accuracy_pct,56.8585,46.3415,67.1037,1000
+confirmatory,S0,150,0.85,D nominal PK only,located,82,82,82,1000
+confirmatory,S0,150,0.85,D nominal PK only,scan_jaccard_L3,1,1,1,1000
+confirmatory,S0,150,0.85,D nominal PK only,scan_tier1_L3_pct,100,100,100,1000
+confirmatory,S0,150,0.85,D nominal PK only,scan_jaccard_L5,1,1,1,1000
+confirmatory,S0,150,0.85,D nominal PK only,scan_tier1_L5_pct,100,100,100,1000
+confirmatory,S0,150,0.85,D nominal PK only,recall_at_4km,1,1,1,1000
+confirmatory,S0,150,0.85,D nominal PK only,spearman_oss_profile,1,1,1,1000
+confirmatory,S0,150,0.85,D nominal PK only,sub_S2_rank,1,1,1,1000
+confirmatory,S0,150,0.85,D nominal PK only,sub_S2_detected_pct,100,100,100,1000
+confirmatory,S0,150,0.85,D nominal PK only,fp_sub_S1_or_S3_pct,0,0,0,1000
+confirmatory,S0,150,0.85,D nominal PK only,sub_S1_deficit_pct,100,100,100,1000
+confirmatory,S0,150,0.85,D nominal PK only,wrong_pk_pct,0,0,0,1000
+confirmatory,S0,150,0.85,D nominal PK only,wrong_subsection_pct,0,0,0,1000
+confirmatory,S0,150,0.85,D nominal PK only,incl_mean_error_m,249.071,220.626,279.199,1000
+confirmatory,S0,150,0.85,D nominal PK only,incl_p90_error_m,442.905,408.06,470.819,1000
+confirmatory,S0,150,0.85,D nominal PK only,half_km_accuracy_pct,50,50,50,1000
+confirmatory,S0,150,0.85,B vs D diagnostics,records_with_pk_moved_by_B,0,0,0,1000
+confirmatory,S0,150,0.85,B vs D diagnostics,no_pk_records_accepted_by_fallback,0,0,0,1000
+confirmatory,S0,150,0.85,B vs D diagnostics,km_screening_differs_pct,0,0,0,1000
+confirmatory,S0,150,0.85,B - D,incl_mean_error_m,-2.25462,-9.18177,3.52915,1000
+confirmatory,S0,150,0.85,B - D,half_km_accuracy_pct,2.71159,-1.21951,6.70732,1000
+confirmatory,S0,150,0.85,B - D,wrong_pk_pct,0,0,0,1000
+confirmatory,S0,150,0.85,B - D,wrong_subsection_pct,0,0,0,1000
+confirmatory,S0,150,0.85,B - D,scan_jaccard_L3,0,0,0,1000
+confirmatory,S0,150,0.85,B - D,scan_jaccard_L5,0,0,0,1000
+confirmatory,S0,150,0.85,B - D,recall_at_4km,0,0,0,1000
+confirmatory,S0,150,0.85,B - D,spearman_oss_profile,0,0,0,1000
+confirmatory,S0,150,0.85,C - D,incl_mean_error_m,-1.71571,-35.2343,32.442,1000
+confirmatory,S0,150,0.85,C - D,half_km_accuracy_pct,6.85854,-3.65854,17.1037,1000
+confirmatory,S0,150,0.85,C - D,wrong_pk_pct,1.31341,0,3.65854,1000
+confirmatory,S0,150,0.85,C - D,wrong_subsection_pct,0,0,0,1000
+confirmatory,S0,150,0.85,C - D,scan_jaccard_L3,0,0,0,1000
+confirmatory,S0,150,0.85,C - D,scan_jaccard_L5,-0.00166667,0,0,1000
+confirmatory,S0,150,0.85,C - D,recall_at_4km,-0.0045,0,0,1000
+confirmatory,S0,150,0.85,C - D,spearman_oss_profile,-0.00455905,-0.0467682,0,1000
+diagnostic bound,S0,350,0.85,A accepted only (diagnostic),located,25.219,20,30,1000
+diagnostic bound,S0,350,0.85,A accepted only (diagnostic),scan_jaccard_L3,0,0,0,1000
+diagnostic bound,S0,350,0.85,A accepted only (diagnostic),scan_tier1_L3_pct,96.3,0,100,1000
+diagnostic bound,S0,350,0.85,A accepted only (diagnostic),scan_jaccard_L5,0.0590667,0,0.4,1000
+diagnostic bound,S0,350,0.85,A accepted only (diagnostic),scan_tier1_L5_pct,94.7,0,100,1000
+diagnostic bound,S0,350,0.85,A accepted only (diagnostic),recall_at_4km,0.3515,0.25,0.5,1000
+diagnostic bound,S0,350,0.85,A accepted only (diagnostic),spearman_oss_profile,0.290525,0.199265,0.35357,1000
+diagnostic bound,S0,350,0.85,A accepted only (diagnostic),sub_S2_rank,2.298,2,3,1000
+diagnostic bound,S0,350,0.85,A accepted only (diagnostic),sub_S2_detected_pct,0,0,0,1000
+diagnostic bound,S0,350,0.85,A accepted only (diagnostic),fp_sub_S1_or_S3_pct,41.1,0,100,1000
+diagnostic bound,S0,350,0.85,A accepted only (diagnostic),sub_S1_deficit_pct,0.7,0,0,1000
+diagnostic bound,S0,350,0.85,A accepted only (diagnostic),wrong_pk_pct,0,0,0,1000
+diagnostic bound,S0,350,0.85,A accepted only (diagnostic),wrong_subsection_pct,0,0,0,1000
+diagnostic bound,S0,350,0.85,A accepted only (diagnostic),incl_mean_error_m,112.038,69.9262,159.139,1000
+diagnostic bound,S0,350,0.85,A accepted only (diagnostic),incl_p90_error_m,273.398,161.266,385.694,1000
+diagnostic bound,S0,350,0.85,A accepted only (diagnostic),half_km_accuracy_pct,79.3453,62.963,94.7368,1000
+diagnostic bound,S0,350,0.85,A accepted only (diagnostic),accepted,25.219,20,30,1000
+exploratory,S0,350,0.85,B fail-safe hybrid,located,82,82,82,1000
+exploratory,S0,350,0.85,B fail-safe hybrid,scan_jaccard_L3,1,1,1,1000
+exploratory,S0,350,0.85,B fail-safe hybrid,scan_tier1_L3_pct,100,100,100,1000
+exploratory,S0,350,0.85,B fail-safe hybrid,scan_jaccard_L5,1,1,1,1000
+exploratory,S0,350,0.85,B fail-safe hybrid,scan_tier1_L5_pct,100,100,100,1000
+exploratory,S0,350,0.85,B fail-safe hybrid,recall_at_4km,1,1,1,1000
+exploratory,S0,350,0.85,B fail-safe hybrid,spearman_oss_profile,1,1,1,1000
+exploratory,S0,350,0.85,B fail-safe hybrid,sub_S2_rank,1,1,1,1000
+exploratory,S0,350,0.85,B fail-safe hybrid,sub_S2_detected_pct,100,100,100,1000
+exploratory,S0,350,0.85,B fail-safe hybrid,fp_sub_S1_or_S3_pct,0,0,0,1000
+exploratory,S0,350,0.85,B fail-safe hybrid,sub_S1_deficit_pct,100,100,100,1000
+exploratory,S0,350,0.85,B fail-safe hybrid,wrong_pk_pct,0,0,0,1000
+exploratory,S0,350,0.85,B fail-safe hybrid,wrong_subsection_pct,0,0,0,1000
+exploratory,S0,350,0.85,B fail-safe hybrid,incl_mean_error_m,223.993,194.799,254.785,1000
+exploratory,S0,350,0.85,B fail-safe hybrid,incl_p90_error_m,439.39,401.738,469.968,1000
+exploratory,S0,350,0.85,B fail-safe hybrid,half_km_accuracy_pct,58.9994,54.253,64.0244,1000
+exploratory,S0,350,0.85,B fail-safe hybrid,accepted,25.219,20,30,1000
+exploratory,S0,350,0.85,C ungated best candidate,located,82,82,82,1000
+exploratory,S0,350,0.85,C ungated best candidate,scan_jaccard_L3,1,1,1,1000
+exploratory,S0,350,0.85,C ungated best candidate,scan_tier1_L3_pct,100,100,100,1000
+exploratory,S0,350,0.85,C ungated best candidate,scan_jaccard_L5,0.998333,1,1,1000
+exploratory,S0,350,0.85,C ungated best candidate,scan_tier1_L5_pct,100,100,100,1000
+exploratory,S0,350,0.85,C ungated best candidate,recall_at_4km,0.9955,1,1,1000
+exploratory,S0,350,0.85,C ungated best candidate,spearman_oss_profile,0.995441,0.953232,1,1000
+exploratory,S0,350,0.85,C ungated best candidate,sub_S2_rank,1,1,1,1000
+exploratory,S0,350,0.85,C ungated best candidate,sub_S2_detected_pct,100,100,100,1000
+exploratory,S0,350,0.85,C ungated best candidate,fp_sub_S1_or_S3_pct,0,0,0,1000
+exploratory,S0,350,0.85,C ungated best candidate,sub_S1_deficit_pct,100,100,100,1000
+exploratory,S0,350,0.85,C ungated best candidate,wrong_pk_pct,1.31341,0,3.65854,1000
+exploratory,S0,350,0.85,C ungated best candidate,wrong_subsection_pct,0,0,0,1000
+exploratory,S0,350,0.85,C ungated best candidate,incl_mean_error_m,230.214,191.375,265.834,1000
+exploratory,S0,350,0.85,C ungated best candidate,incl_p90_error_m,508.321,407.829,597.652,1000
+exploratory,S0,350,0.85,C ungated best candidate,half_km_accuracy_pct,58.6061,48.7805,68.2927,1000
+exploratory,S0,350,0.85,D nominal PK only,located,82,82,82,1000
+exploratory,S0,350,0.85,D nominal PK only,scan_jaccard_L3,1,1,1,1000
+exploratory,S0,350,0.85,D nominal PK only,scan_tier1_L3_pct,100,100,100,1000
+exploratory,S0,350,0.85,D nominal PK only,scan_jaccard_L5,1,1,1,1000
+exploratory,S0,350,0.85,D nominal PK only,scan_tier1_L5_pct,100,100,100,1000
+exploratory,S0,350,0.85,D nominal PK only,recall_at_4km,1,1,1,1000
+exploratory,S0,350,0.85,D nominal PK only,spearman_oss_profile,1,1,1,1000
+exploratory,S0,350,0.85,D nominal PK only,sub_S2_rank,1,1,1,1000
+exploratory,S0,350,0.85,D nominal PK only,sub_S2_detected_pct,100,100,100,1000
+exploratory,S0,350,0.85,D nominal PK only,fp_sub_S1_or_S3_pct,0,0,0,1000
+exploratory,S0,350,0.85,D nominal PK only,sub_S1_deficit_pct,100,100,100,1000
+exploratory,S0,350,0.85,D nominal PK only,wrong_pk_pct,0,0,0,1000
+exploratory,S0,350,0.85,D nominal PK only,wrong_subsection_pct,0,0,0,1000
+exploratory,S0,350,0.85,D nominal PK only,incl_mean_error_m,249.071,220.626,279.199,1000
+exploratory,S0,350,0.85,D nominal PK only,incl_p90_error_m,442.905,408.06,470.819,1000
+exploratory,S0,350,0.85,D nominal PK only,half_km_accuracy_pct,50,50,50,1000
+exploratory,S0,350,0.85,B vs D diagnostics,records_with_pk_moved_by_B,0,0,0,1000
+exploratory,S0,350,0.85,B vs D diagnostics,no_pk_records_accepted_by_fallback,0,0,0,1000
+exploratory,S0,350,0.85,B vs D diagnostics,km_screening_differs_pct,0,0,0,1000
+exploratory,S0,350,0.85,B - D,incl_mean_error_m,-25.0779,-37.4761,-12.0568,1000
+exploratory,S0,350,0.85,B - D,half_km_accuracy_pct,8.99939,4.25305,14.0244,1000
+exploratory,S0,350,0.85,B - D,wrong_pk_pct,0,0,0,1000
+exploratory,S0,350,0.85,B - D,wrong_subsection_pct,0,0,0,1000
+exploratory,S0,350,0.85,B - D,scan_jaccard_L3,0,0,0,1000
+exploratory,S0,350,0.85,B - D,scan_jaccard_L5,0,0,0,1000
+exploratory,S0,350,0.85,B - D,recall_at_4km,0,0,0,1000
+exploratory,S0,350,0.85,B - D,spearman_oss_profile,0,0,0,1000
+exploratory,S0,350,0.85,C - D,incl_mean_error_m,-18.8564,-55.2486,16.421,1000
+exploratory,S0,350,0.85,C - D,half_km_accuracy_pct,8.6061,-1.21951,18.2927,1000
+exploratory,S0,350,0.85,C - D,wrong_pk_pct,1.31341,0,3.65854,1000
+exploratory,S0,350,0.85,C - D,wrong_subsection_pct,0,0,0,1000
+exploratory,S0,350,0.85,C - D,scan_jaccard_L3,0,0,0,1000
+exploratory,S0,350,0.85,C - D,scan_jaccard_L5,-0.00166667,0,0,1000
+exploratory,S0,350,0.85,C - D,recall_at_4km,-0.0045,0,0,1000
+exploratory,S0,350,0.85,C - D,spearman_oss_profile,-0.00455905,-0.0467682,0,1000
+diagnostic bound,S1,150,0.85,A accepted only (diagnostic),located,10.035,5,15,1000
+diagnostic bound,S1,150,0.85,A accepted only (diagnostic),scan_jaccard_L3,0,0,0,1000
+diagnostic bound,S1,150,0.85,A accepted only (diagnostic),scan_tier1_L3_pct,58.8,0,100,1000
+diagnostic bound,S1,150,0.85,A accepted only (diagnostic),scan_jaccard_L5,0.141157,0,0.25,1000
+diagnostic bound,S1,150,0.85,A accepted only (diagnostic),scan_tier1_L5_pct,58.2,0,100,1000
+diagnostic bound,S1,150,0.85,A accepted only (diagnostic),recall_at_4km,0.181,0,0.25,1000
+diagnostic bound,S1,150,0.85,A accepted only (diagnostic),spearman_oss_profile,0.194561,-0.0695688,0.328438,1000
+diagnostic bound,S1,150,0.85,A accepted only (diagnostic),sub_S2_rank,1.614,1,3,1000
+diagnostic bound,S1,150,0.85,A accepted only (diagnostic),sub_S2_detected_pct,0.7,0,0,1000
+diagnostic bound,S1,150,0.85,A accepted only (diagnostic),fp_sub_S1_or_S3_pct,0.6,0,0,1000
+diagnostic bound,S1,150,0.85,A accepted only (diagnostic),sub_S1_deficit_pct,0.1,0,0,1000
+diagnostic bound,S1,150,0.85,A accepted only (diagnostic),wrong_pk_pct,1.57307,0,14.2857,1000
+diagnostic bound,S1,150,0.85,A accepted only (diagnostic),wrong_subsection_pct,0.0266667,0,0,1000
+diagnostic bound,S1,150,0.85,A accepted only (diagnostic),incl_mean_error_m,160.771,60.7044,383.579,1000
+diagnostic bound,S1,150,0.85,A accepted only (diagnostic),incl_p90_error_m,328.727,123.392,698.832,1000
+diagnostic bound,S1,150,0.85,A accepted only (diagnostic),half_km_accuracy_pct,64.3884,33.3333,93.9062,1000
+diagnostic bound,S1,150,0.85,A accepted only (diagnostic),accepted,10.07,5,15,1000
+confirmatory,S1,150,0.85,B fail-safe hybrid,located,78.46,75,82,1000
+confirmatory,S1,150,0.85,B fail-safe hybrid,scan_jaccard_L3,0.6939,0.2,1,1000
+confirmatory,S1,150,0.85,B fail-safe hybrid,scan_tier1_L3_pct,100,100,100,1000
+confirmatory,S1,150,0.85,B fail-safe hybrid,scan_jaccard_L5,0.993067,0.8,1,1000
+confirmatory,S1,150,0.85,B fail-safe hybrid,scan_tier1_L5_pct,100,100,100,1000
+confirmatory,S1,150,0.85,B fail-safe hybrid,recall_at_4km,0.834,0.75,1,1000
+confirmatory,S1,150,0.85,B fail-safe hybrid,spearman_oss_profile,0.968701,0.872669,1,1000
+confirmatory,S1,150,0.85,B fail-safe hybrid,sub_S2_rank,1,1,1,1000
+confirmatory,S1,150,0.85,B fail-safe hybrid,sub_S2_detected_pct,100,100,100,1000
+confirmatory,S1,150,0.85,B fail-safe hybrid,fp_sub_S1_or_S3_pct,0,0,0,1000
+confirmatory,S1,150,0.85,B fail-safe hybrid,sub_S1_deficit_pct,100,100,100,1000
+confirmatory,S1,150,0.85,B fail-safe hybrid,wrong_pk_pct,4.93061,1.23419,10,1000
+confirmatory,S1,150,0.85,B fail-safe hybrid,wrong_subsection_pct,0.735427,0,2.63158,1000
+confirmatory,S1,150,0.85,B fail-safe hybrid,incl_mean_error_m,351.25,270.956,451.766,1000
+confirmatory,S1,150,0.85,B fail-safe hybrid,incl_p90_error_m,562.565,447.204,1068.97,1000
+confirmatory,S1,150,0.85,B fail-safe hybrid,half_km_accuracy_pct,47.3506,42.6829,51.8293,1000
+confirmatory,S1,150,0.85,B fail-safe hybrid,accepted,10.07,5,15,1000
+confirmatory,S1,150,0.85,C ungated best candidate,located,81.718,80,82,1000
+confirmatory,S1,150,0.85,C ungated best candidate,scan_jaccard_L3,0.717333,0.2,1,1000
+confirmatory,S1,150,0.85,C ungated best candidate,scan_tier1_L3_pct,100,100,100,1000
+confirmatory,S1,150,0.85,C ungated best candidate,scan_jaccard_L5,0.9806,0.666667,1,1000
+confirmatory,S1,150,0.85,C ungated best candidate,scan_tier1_L5_pct,100,100,100,1000
+confirmatory,S1,150,0.85,C ungated best candidate,recall_at_4km,0.80575,0.5,1,1000
+confirmatory,S1,150,0.85,C ungated best candidate,spearman_oss_profile,0.945569,0.835925,0.997037,1000
+confirmatory,S1,150,0.85,C ungated best candidate,sub_S2_rank,1,1,1,1000
+confirmatory,S1,150,0.85,C ungated best candidate,sub_S2_detected_pct,100,100,100,1000
+confirmatory,S1,150,0.85,C ungated best candidate,fp_sub_S1_or_S3_pct,0,0,0,1000
+confirmatory,S1,150,0.85,C ungated best candidate,sub_S1_deficit_pct,100,100,100,1000
+confirmatory,S1,150,0.85,C ungated best candidate,wrong_pk_pct,9.55964,3.65854,16.0494,1000
+confirmatory,S1,150,0.85,C ungated best candidate,wrong_subsection_pct,3.19186,0,7.31707,1000
+confirmatory,S1,150,0.85,C ungated best candidate,incl_mean_error_m,458.157,292.538,676.979,1000
+confirmatory,S1,150,0.85,C ungated best candidate,incl_p90_error_m,681.844,498.579,1147.59,1000
+confirmatory,S1,150,0.85,C ungated best candidate,half_km_accuracy_pct,49.8683,39.0244,60.9756,1000
+confirmatory,S1,150,0.85,D nominal PK only,located,77.657,73,81,1000
+confirmatory,S1,150,0.85,D nominal PK only,scan_jaccard_L3,0.7238,0.2,1,1000
+confirmatory,S1,150,0.85,D nominal PK only,scan_tier1_L3_pct,100,100,100,1000
+confirmatory,S1,150,0.85,D nominal PK only,scan_jaccard_L5,0.993067,0.8,1,1000
+confirmatory,S1,150,0.85,D nominal PK only,scan_tier1_L5_pct,100,100,100,1000
+confirmatory,S1,150,0.85,D nominal PK only,recall_at_4km,0.82775,0.75,1,1000
+confirmatory,S1,150,0.85,D nominal PK only,spearman_oss_profile,0.967346,0.867667,0.999256,1000
+confirmatory,S1,150,0.85,D nominal PK only,sub_S2_rank,1,1,1,1000
+confirmatory,S1,150,0.85,D nominal PK only,sub_S2_detected_pct,100,100,100,1000
+confirmatory,S1,150,0.85,D nominal PK only,fp_sub_S1_or_S3_pct,0,0,0,1000
+confirmatory,S1,150,0.85,D nominal PK only,sub_S1_deficit_pct,100,100,100,1000
+confirmatory,S1,150,0.85,D nominal PK only,wrong_pk_pct,4.81914,1.23457,9.87654,1000
+confirmatory,S1,150,0.85,D nominal PK only,wrong_subsection_pct,0.741016,0,2.66667,1000
+confirmatory,S1,150,0.85,D nominal PK only,incl_mean_error_m,356.533,276.322,459.741,1000
+confirmatory,S1,150,0.85,D nominal PK only,incl_p90_error_m,572.32,447.193,1114.84,1000
+confirmatory,S1,150,0.85,D nominal PK only,half_km_accuracy_pct,45.0707,41.4634,48.1707,1000
+confirmatory,S1,150,0.85,B vs D diagnostics,records_with_pk_moved_by_B,0,0,0,1000
+confirmatory,S1,150,0.85,B vs D diagnostics,no_pk_records_accepted_by_fallback,0.838,0,3,1000
+confirmatory,S1,150,0.85,B vs D diagnostics,km_screening_differs_pct,55.5,0,100,1000
+confirmatory,S1,150,0.85,B - D,incl_mean_error_m,-5.28297,-32.3215,13.596,1000
+confirmatory,S1,150,0.85,B - D,half_km_accuracy_pct,2.27988,-1.82927,6.09756,1000
+confirmatory,S1,150,0.85,B - D,wrong_pk_pct,0.11147,-0.207792,1.24744,1000
+confirmatory,S1,150,0.85,B - D,wrong_subsection_pct,-0.005589,-0.065757,0,1000
+confirmatory,S1,150,0.85,B - D,scan_jaccard_L3,-0.0299,-0.5,0,1000
+confirmatory,S1,150,0.85,B - D,scan_jaccard_L5,0,0,0,1000
+confirmatory,S1,150,0.85,B - D,recall_at_4km,0.00625,-0.25,0.25,1000
+confirmatory,S1,150,0.85,B - D,spearman_oss_profile,0.00135562,-0.020772,0.0268028,1000
+confirmatory,S1,150,0.85,C - D,incl_mean_error_m,101.624,-2.81797,233.664,1000
+confirmatory,S1,150,0.85,C - D,half_km_accuracy_pct,4.79756,-5.4878,15.2439,1000
+confirmatory,S1,150,0.85,C - D,wrong_pk_pct,4.7405,1.0061,10.13,1000
+confirmatory,S1,150,0.85,C - D,wrong_subsection_pct,2.45085,-0.0463106,6.09756,1000
+confirmatory,S1,150,0.85,C - D,scan_jaccard_L3,-0.00646667,-0.5,0.3,1000
+confirmatory,S1,150,0.85,C - D,scan_jaccard_L5,-0.0124667,-0.333333,0,1000
+confirmatory,S1,150,0.85,C - D,recall_at_4km,-0.022,-0.25,0.25,1000
+confirmatory,S1,150,0.85,C - D,spearman_oss_profile,-0.0217767,-0.107057,0.0208276,1000
+diagnostic bound,S1,350,0.85,A accepted only (diagnostic),located,17.678,12,24,1000
+diagnostic bound,S1,350,0.85,A accepted only (diagnostic),scan_jaccard_L3,0,0,0,1000
+diagnostic bound,S1,350,0.85,A accepted only (diagnostic),scan_tier1_L3_pct,76.5,0,100,1000
+diagnostic bound,S1,350,0.85,A accepted only (diagnostic),scan_jaccard_L5,0.0759595,0,0.4,1000
+diagnostic bound,S1,350,0.85,A accepted only (diagnostic),scan_tier1_L5_pct,74.3,0,100,1000
+diagnostic bound,S1,350,0.85,A accepted only (diagnostic),recall_at_4km,0.33225,0.25,0.5,1000
+diagnostic bound,S1,350,0.85,A accepted only (diagnostic),spearman_oss_profile,0.273441,0.129069,0.384541,1000
+diagnostic bound,S1,350,0.85,A accepted only (diagnostic),sub_S2_rank,2.353,1,3,1000
+diagnostic bound,S1,350,0.85,A accepted only (diagnostic),sub_S2_detected_pct,0,0,0,1000
+diagnostic bound,S1,350,0.85,A accepted only (diagnostic),fp_sub_S1_or_S3_pct,21.6,0,100,1000
+diagnostic bound,S1,350,0.85,A accepted only (diagnostic),sub_S1_deficit_pct,1.5,0,0,1000
+diagnostic bound,S1,350,0.85,A accepted only (diagnostic),wrong_pk_pct,1.23646,0,8.33333,1000
+diagnostic bound,S1,350,0.85,A accepted only (diagnostic),wrong_subsection_pct,0.0148629,0,0,1000
+diagnostic bound,S1,350,0.85,A accepted only (diagnostic),incl_mean_error_m,134.231,67.016,264.646,1000
+diagnostic bound,S1,350,0.85,A accepted only (diagnostic),incl_p90_error_m,296.748,141.896,504.259,1000
+diagnostic bound,S1,350,0.85,A accepted only (diagnostic),half_km_accuracy_pct,76.6721,53.8462,94.4518,1000
+diagnostic bound,S1,350,0.85,A accepted only (diagnostic),accepted,17.718,12,24,1000
+exploratory,S1,350,0.85,B fail-safe hybrid,located,78.46,75,82,1000
+exploratory,S1,350,0.85,B fail-safe hybrid,scan_jaccard_L3,0.6939,0.2,1,1000
+exploratory,S1,350,0.85,B fail-safe hybrid,scan_tier1_L3_pct,100,100,100,1000
+exploratory,S1,350,0.85,B fail-safe hybrid,scan_jaccard_L5,0.993067,0.8,1,1000
+exploratory,S1,350,0.85,B fail-safe hybrid,scan_tier1_L5_pct,100,100,100,1000
+exploratory,S1,350,0.85,B fail-safe hybrid,recall_at_4km,0.834,0.75,1,1000
+exploratory,S1,350,0.85,B fail-safe hybrid,spearman_oss_profile,0.968701,0.872669,1,1000
+exploratory,S1,350,0.85,B fail-safe hybrid,sub_S2_rank,1,1,1,1000
+exploratory,S1,350,0.85,B fail-safe hybrid,sub_S2_detected_pct,100,100,100,1000
+exploratory,S1,350,0.85,B fail-safe hybrid,fp_sub_S1_or_S3_pct,0,0,0,1000
+exploratory,S1,350,0.85,B fail-safe hybrid,sub_S1_deficit_pct,100,100,100,1000
+exploratory,S1,350,0.85,B fail-safe hybrid,wrong_pk_pct,4.93061,1.23419,10,1000
+exploratory,S1,350,0.85,B fail-safe hybrid,wrong_subsection_pct,0.735427,0,2.63158,1000
+exploratory,S1,350,0.85,B fail-safe hybrid,incl_mean_error_m,337.051,256.769,436.765,1000
+exploratory,S1,350,0.85,B fail-safe hybrid,incl_p90_error_m,565.656,445.025,1072.92,1000
+exploratory,S1,350,0.85,B fail-safe hybrid,half_km_accuracy_pct,51.3646,45.7317,56.7226,1000
+exploratory,S1,350,0.85,B fail-safe hybrid,accepted,17.718,12,24,1000
+exploratory,S1,350,0.85,C ungated best candidate,located,81.718,80,82,1000
+exploratory,S1,350,0.85,C ungated best candidate,scan_jaccard_L3,0.719233,0.2,1,1000
+exploratory,S1,350,0.85,C ungated best candidate,scan_tier1_L3_pct,100,100,100,1000
+exploratory,S1,350,0.85,C ungated best candidate,scan_jaccard_L5,0.977267,0.666667,1,1000
+exploratory,S1,350,0.85,C ungated best candidate,scan_tier1_L5_pct,100,100,100,1000
+exploratory,S1,350,0.85,C ungated best candidate,recall_at_4km,0.80275,0.5,1,1000
+exploratory,S1,350,0.85,C ungated best candidate,spearman_oss_profile,0.944634,0.83549,0.997037,1000
+exploratory,S1,350,0.85,C ungated best candidate,sub_S2_rank,1,1,1,1000
+exploratory,S1,350,0.85,C ungated best candidate,sub_S2_detected_pct,100,100,100,1000
+exploratory,S1,350,0.85,C ungated best candidate,fp_sub_S1_or_S3_pct,0,0,0,1000
+exploratory,S1,350,0.85,C ungated best candidate,sub_S1_deficit_pct,100,100,100,1000
+exploratory,S1,350,0.85,C ungated best candidate,wrong_pk_pct,9.6907,3.65854,17.0732,1000
+exploratory,S1,350,0.85,C ungated best candidate,wrong_subsection_pct,3.19186,0,7.31707,1000
+exploratory,S1,350,0.85,C ungated best candidate,incl_mean_error_m,446.647,280.168,661.583,1000
+exploratory,S1,350,0.85,C ungated best candidate,incl_p90_error_m,686.217,499.391,1154.47,1000
+exploratory,S1,350,0.85,C ungated best candidate,half_km_accuracy_pct,51.0841,40.2439,62.1951,1000
+exploratory,S1,350,0.85,D nominal PK only,located,77.657,73,81,1000
+exploratory,S1,350,0.85,D nominal PK only,scan_jaccard_L3,0.7238,0.2,1,1000
+exploratory,S1,350,0.85,D nominal PK only,scan_tier1_L3_pct,100,100,100,1000
+exploratory,S1,350,0.85,D nominal PK only,scan_jaccard_L5,0.993067,0.8,1,1000
+exploratory,S1,350,0.85,D nominal PK only,scan_tier1_L5_pct,100,100,100,1000
+exploratory,S1,350,0.85,D nominal PK only,recall_at_4km,0.82775,0.75,1,1000
+exploratory,S1,350,0.85,D nominal PK only,spearman_oss_profile,0.967346,0.867667,0.999256,1000
+exploratory,S1,350,0.85,D nominal PK only,sub_S2_rank,1,1,1,1000
+exploratory,S1,350,0.85,D nominal PK only,sub_S2_detected_pct,100,100,100,1000
+exploratory,S1,350,0.85,D nominal PK only,fp_sub_S1_or_S3_pct,0,0,0,1000
+exploratory,S1,350,0.85,D nominal PK only,sub_S1_deficit_pct,100,100,100,1000
+exploratory,S1,350,0.85,D nominal PK only,wrong_pk_pct,4.81914,1.23457,9.87654,1000
+exploratory,S1,350,0.85,D nominal PK only,wrong_subsection_pct,0.741016,0,2.66667,1000
+exploratory,S1,350,0.85,D nominal PK only,incl_mean_error_m,356.533,276.322,459.741,1000
+exploratory,S1,350,0.85,D nominal PK only,incl_p90_error_m,572.32,447.193,1114.84,1000
+exploratory,S1,350,0.85,D nominal PK only,half_km_accuracy_pct,45.0707,41.4634,48.1707,1000
+exploratory,S1,350,0.85,B vs D diagnostics,records_with_pk_moved_by_B,0,0,0,1000
+exploratory,S1,350,0.85,B vs D diagnostics,no_pk_records_accepted_by_fallback,0.838,0,3,1000
+exploratory,S1,350,0.85,B vs D diagnostics,km_screening_differs_pct,55.5,0,100,1000
+exploratory,S1,350,0.85,B - D,incl_mean_error_m,-19.4824,-46.4413,5.50091,1000
+exploratory,S1,350,0.85,B - D,half_km_accuracy_pct,6.2939,1.21951,10.3811,1000
+exploratory,S1,350,0.85,B - D,wrong_pk_pct,0.11147,-0.207792,1.24744,1000
+exploratory,S1,350,0.85,B - D,wrong_subsection_pct,-0.005589,-0.065757,0,1000
+exploratory,S1,350,0.85,B - D,scan_jaccard_L3,-0.0299,-0.5,0,1000
+exploratory,S1,350,0.85,B - D,scan_jaccard_L5,0,0,0,1000
+exploratory,S1,350,0.85,B - D,recall_at_4km,0.00625,-0.25,0.25,1000
+exploratory,S1,350,0.85,B - D,spearman_oss_profile,0.00135562,-0.020772,0.0268028,1000
+exploratory,S1,350,0.85,C - D,incl_mean_error_m,90.1138,-16.7485,221.57,1000
+exploratory,S1,350,0.85,C - D,half_km_accuracy_pct,6.01341,-3.65854,15.8689,1000
+exploratory,S1,350,0.85,C - D,wrong_pk_pct,4.87156,1.03659,10.4175,1000
+exploratory,S1,350,0.85,C - D,wrong_subsection_pct,2.45085,-0.0463106,6.09756,1000
+exploratory,S1,350,0.85,C - D,scan_jaccard_L3,-0.00456667,-0.5,0.3,1000
+exploratory,S1,350,0.85,C - D,scan_jaccard_L5,-0.0158,-0.333333,0,1000
+exploratory,S1,350,0.85,C - D,recall_at_4km,-0.025,-0.25,0.25,1000
+exploratory,S1,350,0.85,C - D,spearman_oss_profile,-0.0227113,-0.110547,0.0202426,1000
+diagnostic bound,S2,150,0.85,A accepted only (diagnostic),located,7.029,3,12,1000
+diagnostic bound,S2,150,0.85,A accepted only (diagnostic),scan_jaccard_L3,0,0,0,1000
+diagnostic bound,S2,150,0.85,A accepted only (diagnostic),scan_tier1_L3_pct,37.7,0,100,1000
+diagnostic bound,S2,150,0.85,A accepted only (diagnostic),scan_jaccard_L5,0.116486,0,0.25,1000
+diagnostic bound,S2,150,0.85,A accepted only (diagnostic),scan_tier1_L5_pct,37.3,0,100,1000
+diagnostic bound,S2,150,0.85,A accepted only (diagnostic),recall_at_4km,0.1585,0,0.25,1000
+diagnostic bound,S2,150,0.85,A accepted only (diagnostic),spearman_oss_profile,0.169593,-0.0937754,0.334189,1000
+diagnostic bound,S2,150,0.85,A accepted only (diagnostic),sub_S2_rank,1.687,1,3,1000
+diagnostic bound,S2,150,0.85,A accepted only (diagnostic),sub_S2_detected_pct,0.9,0,0,1000
+diagnostic bound,S2,150,0.85,A accepted only (diagnostic),fp_sub_S1_or_S3_pct,1,0,0,1000
+diagnostic bound,S2,150,0.85,A accepted only (diagnostic),sub_S1_deficit_pct,0,0,0,1000
+diagnostic bound,S2,150,0.85,A accepted only (diagnostic),wrong_pk_pct,3.67336,0,25,1000
+diagnostic bound,S2,150,0.85,A accepted only (diagnostic),wrong_subsection_pct,0.274524,0,0,1000
+diagnostic bound,S2,150,0.85,A accepted only (diagnostic),incl_mean_error_m,194.039,48.3236,650.029,1000
+diagnostic bound,S2,150,0.85,A accepted only (diagnostic),incl_p90_error_m,412.555,88.2204,1459.41,1000
+diagnostic bound,S2,150,0.85,A accepted only (diagnostic),half_km_accuracy_pct,62.7436,20,100,1000
+diagnostic bound,S2,150,0.85,A accepted only (diagnostic),accepted,7.085,3,12,1000
+confirmatory,S2,150,0.85,B fail-safe hybrid,located,74.624,69,79,1000
+confirmatory,S2,150,0.85,B fail-safe hybrid,scan_jaccard_L3,0.628367,0.2,1,1000
+confirmatory,S2,150,0.85,B fail-safe hybrid,scan_tier1_L3_pct,100,100,100,1000
+confirmatory,S2,150,0.85,B fail-safe hybrid,scan_jaccard_L5,0.977267,0.8,1,1000
+confirmatory,S2,150,0.85,B fail-safe hybrid,scan_tier1_L5_pct,100,100,100,1000
+confirmatory,S2,150,0.85,B fail-safe hybrid,recall_at_4km,0.7895,0.5,1,1000
+confirmatory,S2,150,0.85,B fail-safe hybrid,spearman_oss_profile,0.939726,0.802379,0.994806,1000
+confirmatory,S2,150,0.85,B fail-safe hybrid,sub_S2_rank,1,1,1,1000
+confirmatory,S2,150,0.85,B fail-safe hybrid,sub_S2_detected_pct,100,100,100,1000
+confirmatory,S2,150,0.85,B fail-safe hybrid,fp_sub_S1_or_S3_pct,0,0,0,1000
+confirmatory,S2,150,0.85,B fail-safe hybrid,sub_S1_deficit_pct,100,100,100,1000
+confirmatory,S2,150,0.85,B fail-safe hybrid,wrong_pk_pct,9.60471,2.93807,16.461,1000
+confirmatory,S2,150,0.85,B fail-safe hybrid,wrong_subsection_pct,1.54996,0,5.19481,1000
+confirmatory,S2,150,0.85,B fail-safe hybrid,incl_mean_error_m,452.107,339.328,588.182,1000
+confirmatory,S2,150,0.85,B fail-safe hybrid,incl_p90_error_m,1037.37,487.309,1722.2,1000
+confirmatory,S2,150,0.85,B fail-safe hybrid,half_km_accuracy_pct,42.4043,37.1951,47.561,1000
+confirmatory,S2,150,0.85,B fail-safe hybrid,accepted,7.085,3,12,1000
+confirmatory,S2,150,0.85,C ungated best candidate,located,81.494,80,82,1000
+confirmatory,S2,150,0.85,C ungated best candidate,scan_jaccard_L3,0.646633,0.2,1,1000
+confirmatory,S2,150,0.85,C ungated best candidate,scan_tier1_L3_pct,99.8,100,100,1000
+confirmatory,S2,150,0.85,C ungated best candidate,scan_jaccard_L5,0.9632,0.666667,1,1000
+confirmatory,S2,150,0.85,C ungated best candidate,scan_tier1_L5_pct,100,100,100,1000
+confirmatory,S2,150,0.85,C ungated best candidate,recall_at_4km,0.719,0.5,1,1000
+confirmatory,S2,150,0.85,C ungated best candidate,spearman_oss_profile,0.891273,0.702194,0.985967,1000
+confirmatory,S2,150,0.85,C ungated best candidate,sub_S2_rank,1,1,1,1000
+confirmatory,S2,150,0.85,C ungated best candidate,sub_S2_detected_pct,97.6,100,100,1000
+confirmatory,S2,150,0.85,C ungated best candidate,fp_sub_S1_or_S3_pct,0,0,0,1000
+confirmatory,S2,150,0.85,C ungated best candidate,sub_S1_deficit_pct,100,100,100,1000
+confirmatory,S2,150,0.85,C ungated best candidate,wrong_pk_pct,17.4859,9.7561,25.934,1000
+confirmatory,S2,150,0.85,C ungated best candidate,wrong_subsection_pct,6.49077,1.23457,12.1989,1000
+confirmatory,S2,150,0.85,C ungated best candidate,incl_mean_error_m,665.453,416.154,961.699,1000
+confirmatory,S2,150,0.85,C ungated best candidate,incl_p90_error_m,1325.38,634.387,3765.4,1000
+confirmatory,S2,150,0.85,C ungated best candidate,half_km_accuracy_pct,43.9451,32.9268,54.878,1000
+confirmatory,S2,150,0.85,D nominal PK only,located,73.472,67,78.025,1000
+confirmatory,S2,150,0.85,D nominal PK only,scan_jaccard_L3,0.659967,0.2,1,1000
+confirmatory,S2,150,0.85,D nominal PK only,scan_tier1_L3_pct,100,100,100,1000
+confirmatory,S2,150,0.85,D nominal PK only,scan_jaccard_L5,0.978933,0.8,1,1000
+confirmatory,S2,150,0.85,D nominal PK only,scan_tier1_L5_pct,100,100,100,1000
+confirmatory,S2,150,0.85,D nominal PK only,recall_at_4km,0.785,0.5,1,1000
+confirmatory,S2,150,0.85,D nominal PK only,spearman_oss_profile,0.938301,0.802379,0.99407,1000
+confirmatory,S2,150,0.85,D nominal PK only,sub_S2_rank,1,1,1,1000
+confirmatory,S2,150,0.85,D nominal PK only,sub_S2_detected_pct,100,100,100,1000
+confirmatory,S2,150,0.85,D nominal PK only,fp_sub_S1_or_S3_pct,0,0,0,1000
+confirmatory,S2,150,0.85,D nominal PK only,sub_S1_deficit_pct,100,100,100,1000
+confirmatory,S2,150,0.85,D nominal PK only,wrong_pk_pct,9.47002,2.85714,16.6667,1000
+confirmatory,S2,150,0.85,D nominal PK only,wrong_subsection_pct,1.55506,0,5.26491,1000
+confirmatory,S2,150,0.85,D nominal PK only,incl_mean_error_m,457.554,348.187,589.592,1000
+confirmatory,S2,150,0.85,D nominal PK only,incl_p90_error_m,1056.86,490.814,1807.42,1000
+confirmatory,S2,150,0.85,D nominal PK only,half_km_accuracy_pct,40.5567,35.9756,44.5122,1000
+confirmatory,S2,150,0.85,B vs D diagnostics,records_with_pk_moved_by_B,0,0,0,1000
+confirmatory,S2,150,0.85,B vs D diagnostics,no_pk_records_accepted_by_fallback,1.207,0,4,1000
+confirmatory,S2,150,0.85,B vs D diagnostics,km_screening_differs_pct,67.1,0,100,1000
+confirmatory,S2,150,0.85,B - D,incl_mean_error_m,-5.44724,-37.7992,29.4848,1000
+confirmatory,S2,150,0.85,B - D,half_km_accuracy_pct,1.84756,-1.21951,5.4878,1000
+confirmatory,S2,150,0.85,B - D,wrong_pk_pct,0.134687,-0.436706,1.2716,1000
+confirmatory,S2,150,0.85,B - D,wrong_subsection_pct,-0.00509929,-0.124366,0,1000
+confirmatory,S2,150,0.85,B - D,scan_jaccard_L3,-0.0316,-0.5,0,1000
+confirmatory,S2,150,0.85,B - D,scan_jaccard_L5,-0.00166667,0,0,1000
+confirmatory,S2,150,0.85,B - D,recall_at_4km,0.0045,0,0.25,1000
+confirmatory,S2,150,0.85,B - D,spearman_oss_profile,0.00142544,-0.0296052,0.0379195,1000
+confirmatory,S2,150,0.85,C - D,incl_mean_error_m,207.899,51.4423,397.21,1000
+confirmatory,S2,150,0.85,C - D,half_km_accuracy_pct,3.38841,-6.70732,13.4146,1000
+confirmatory,S2,150,0.85,C - D,wrong_pk_pct,8.01584,2.31665,14.1617,1000
+confirmatory,S2,150,0.85,C - D,wrong_subsection_pct,4.93571,1.02678,10,1000
+confirmatory,S2,150,0.85,C - D,scan_jaccard_L3,-0.0133333,-0.5,0.3,1000
+confirmatory,S2,150,0.85,C - D,scan_jaccard_L5,-0.0157333,-0.333333,0,1000
+confirmatory,S2,150,0.85,C - D,recall_at_4km,-0.066,-0.25,0.25,1000
+confirmatory,S2,150,0.85,C - D,spearman_oss_profile,-0.0470273,-0.177613,0.0209829,1000
+diagnostic bound,S2,350,0.85,A accepted only (diagnostic),located,11.978,6,19,1000
+diagnostic bound,S2,350,0.85,A accepted only (diagnostic),scan_jaccard_L3,0,0,0,1000
+diagnostic bound,S2,350,0.85,A accepted only (diagnostic),scan_tier1_L3_pct,54.1,0,100,1000
+diagnostic bound,S2,350,0.85,A accepted only (diagnostic),scan_jaccard_L5,0.0813278,0,0.4,1000
+diagnostic bound,S2,350,0.85,A accepted only (diagnostic),scan_tier1_L5_pct,51.7,0,100,1000
+diagnostic bound,S2,350,0.85,A accepted only (diagnostic),recall_at_4km,0.31075,0,0.5,1000
+diagnostic bound,S2,350,0.85,A accepted only (diagnostic),spearman_oss_profile,0.254296,0.0424629,0.400345,1000
+diagnostic bound,S2,350,0.85,A accepted only (diagnostic),sub_S2_rank,2.331,1,3,1000
+diagnostic bound,S2,350,0.85,A accepted only (diagnostic),sub_S2_detected_pct,0,0,0,1000
+diagnostic bound,S2,350,0.85,A accepted only (diagnostic),fp_sub_S1_or_S3_pct,10.7,0,100,1000
+diagnostic bound,S2,350,0.85,A accepted only (diagnostic),sub_S1_deficit_pct,1.3,0,0,1000
+diagnostic bound,S2,350,0.85,A accepted only (diagnostic),wrong_pk_pct,2.69707,0,15.3846,1000
+diagnostic bound,S2,350,0.85,A accepted only (diagnostic),wrong_subsection_pct,0.148493,0,0,1000
+diagnostic bound,S2,350,0.85,A accepted only (diagnostic),incl_mean_error_m,160.675,56.2988,424.225,1000
+diagnostic bound,S2,350,0.85,A accepted only (diagnostic),incl_p90_error_m,338.03,121.581,853.303,1000
+diagnostic bound,S2,350,0.85,A accepted only (diagnostic),half_km_accuracy_pct,74.1749,46.6538,100,1000
+diagnostic bound,S2,350,0.85,A accepted only (diagnostic),accepted,12.045,6,19,1000
+exploratory,S2,350,0.85,B fail-safe hybrid,located,74.624,69,79,1000
+exploratory,S2,350,0.85,B fail-safe hybrid,scan_jaccard_L3,0.628367,0.2,1,1000
+exploratory,S2,350,0.85,B fail-safe hybrid,scan_tier1_L3_pct,100,100,100,1000
+exploratory,S2,350,0.85,B fail-safe hybrid,scan_jaccard_L5,0.977267,0.8,1,1000
+exploratory,S2,350,0.85,B fail-safe hybrid,scan_tier1_L5_pct,100,100,100,1000
+exploratory,S2,350,0.85,B fail-safe hybrid,recall_at_4km,0.7895,0.5,1,1000
+exploratory,S2,350,0.85,B fail-safe hybrid,spearman_oss_profile,0.939726,0.802379,0.994806,1000
+exploratory,S2,350,0.85,B fail-safe hybrid,sub_S2_rank,1,1,1,1000
+exploratory,S2,350,0.85,B fail-safe hybrid,sub_S2_detected_pct,100,100,100,1000
+exploratory,S2,350,0.85,B fail-safe hybrid,fp_sub_S1_or_S3_pct,0,0,0,1000
+exploratory,S2,350,0.85,B fail-safe hybrid,sub_S1_deficit_pct,100,100,100,1000
+exploratory,S2,350,0.85,B fail-safe hybrid,wrong_pk_pct,9.60471,2.93807,16.461,1000
+exploratory,S2,350,0.85,B fail-safe hybrid,wrong_subsection_pct,1.54996,0,5.19481,1000
+exploratory,S2,350,0.85,B fail-safe hybrid,incl_mean_error_m,443.718,329.41,579.21,1000
+exploratory,S2,350,0.85,B fail-safe hybrid,incl_p90_error_m,1037.89,488.231,1722.2,1000
+exploratory,S2,350,0.85,B fail-safe hybrid,half_km_accuracy_pct,44.8707,39.0244,50.6098,1000
+exploratory,S2,350,0.85,B fail-safe hybrid,accepted,12.045,6,19,1000
+exploratory,S2,350,0.85,C ungated best candidate,located,81.494,80,82,1000
+exploratory,S2,350,0.85,C ungated best candidate,scan_jaccard_L3,0.650433,0.2,1,1000
+exploratory,S2,350,0.85,C ungated best candidate,scan_tier1_L3_pct,99.8,100,100,1000
+exploratory,S2,350,0.85,C ungated best candidate,scan_jaccard_L5,0.9576,0.666667,1,1000
+exploratory,S2,350,0.85,C ungated best candidate,scan_tier1_L5_pct,100,100,100,1000
+exploratory,S2,350,0.85,C ungated best candidate,recall_at_4km,0.71375,0.5,1,1000
+exploratory,S2,350,0.85,C ungated best candidate,spearman_oss_profile,0.889765,0.700744,0.98595,1000
+exploratory,S2,350,0.85,C ungated best candidate,sub_S2_rank,1,1,1,1000
+exploratory,S2,350,0.85,C ungated best candidate,sub_S2_detected_pct,97.6,100,100,1000
+exploratory,S2,350,0.85,C ungated best candidate,fp_sub_S1_or_S3_pct,0,0,0,1000
+exploratory,S2,350,0.85,C ungated best candidate,sub_S1_deficit_pct,100,100,100,1000
+exploratory,S2,350,0.85,C ungated best candidate,wrong_pk_pct,17.6626,9.7561,26.8293,1000
+exploratory,S2,350,0.85,C ungated best candidate,wrong_subsection_pct,6.49077,1.23457,12.1989,1000
+exploratory,S2,350,0.85,C ungated best candidate,incl_mean_error_m,657.958,411.034,951.949,1000
+exploratory,S2,350,0.85,C ungated best candidate,incl_p90_error_m,1327.45,639.407,3765.4,1000
+exploratory,S2,350,0.85,C ungated best candidate,half_km_accuracy_pct,44.811,34.1463,56.0976,1000
+exploratory,S2,350,0.85,D nominal PK only,located,73.472,67,78.025,1000
+exploratory,S2,350,0.85,D nominal PK only,scan_jaccard_L3,0.659967,0.2,1,1000
+exploratory,S2,350,0.85,D nominal PK only,scan_tier1_L3_pct,100,100,100,1000
+exploratory,S2,350,0.85,D nominal PK only,scan_jaccard_L5,0.978933,0.8,1,1000
+exploratory,S2,350,0.85,D nominal PK only,scan_tier1_L5_pct,100,100,100,1000
+exploratory,S2,350,0.85,D nominal PK only,recall_at_4km,0.785,0.5,1,1000
+exploratory,S2,350,0.85,D nominal PK only,spearman_oss_profile,0.938301,0.802379,0.99407,1000
+exploratory,S2,350,0.85,D nominal PK only,sub_S2_rank,1,1,1,1000
+exploratory,S2,350,0.85,D nominal PK only,sub_S2_detected_pct,100,100,100,1000
+exploratory,S2,350,0.85,D nominal PK only,fp_sub_S1_or_S3_pct,0,0,0,1000
+exploratory,S2,350,0.85,D nominal PK only,sub_S1_deficit_pct,100,100,100,1000
+exploratory,S2,350,0.85,D nominal PK only,wrong_pk_pct,9.47002,2.85714,16.6667,1000
+exploratory,S2,350,0.85,D nominal PK only,wrong_subsection_pct,1.55506,0,5.26491,1000
+exploratory,S2,350,0.85,D nominal PK only,incl_mean_error_m,457.554,348.187,589.592,1000
+exploratory,S2,350,0.85,D nominal PK only,incl_p90_error_m,1056.86,490.814,1807.42,1000
+exploratory,S2,350,0.85,D nominal PK only,half_km_accuracy_pct,40.5567,35.9756,44.5122,1000
+exploratory,S2,350,0.85,B vs D diagnostics,records_with_pk_moved_by_B,0,0,0,1000
+exploratory,S2,350,0.85,B vs D diagnostics,no_pk_records_accepted_by_fallback,1.207,0,4,1000
+exploratory,S2,350,0.85,B vs D diagnostics,km_screening_differs_pct,67.1,0,100,1000
+exploratory,S2,350,0.85,B - D,incl_mean_error_m,-13.8355,-46.7833,19.2773,1000
+exploratory,S2,350,0.85,B - D,half_km_accuracy_pct,4.31402,0.609756,8.53659,1000
+exploratory,S2,350,0.85,B - D,wrong_pk_pct,0.134687,-0.436706,1.2716,1000
+exploratory,S2,350,0.85,B - D,wrong_subsection_pct,-0.00509929,-0.124366,0,1000
+exploratory,S2,350,0.85,B - D,scan_jaccard_L3,-0.0316,-0.5,0,1000
+exploratory,S2,350,0.85,B - D,scan_jaccard_L5,-0.00166667,0,0,1000
+exploratory,S2,350,0.85,B - D,recall_at_4km,0.0045,0,0.25,1000
+exploratory,S2,350,0.85,B - D,spearman_oss_profile,0.00142544,-0.0296052,0.0379195,1000
+exploratory,S2,350,0.85,C - D,incl_mean_error_m,200.404,45.13,392.44,1000
+exploratory,S2,350,0.85,C - D,half_km_accuracy_pct,4.25427,-6.09756,14.0244,1000
+exploratory,S2,350,0.85,C - D,wrong_pk_pct,8.19256,2.37562,14.7625,1000
+exploratory,S2,350,0.85,C - D,wrong_subsection_pct,4.93571,1.02678,10,1000
+exploratory,S2,350,0.85,C - D,scan_jaccard_L3,-0.00953333,-0.5,0.3,1000
+exploratory,S2,350,0.85,C - D,scan_jaccard_L5,-0.0213333,-0.333333,0,1000
+exploratory,S2,350,0.85,C - D,recall_at_4km,-0.07125,-0.25,0.25,1000
+exploratory,S2,350,0.85,C - D,spearman_oss_profile,-0.0485358,-0.181421,0.0207915,1000
+reference,registry,,,Reference (registry = truth at km level),scan_cluster_L3,"[32.5, 35.5)",,,
+reference,registry,,,Reference (registry = truth at km level),scan_cluster_L5,"[32.5, 37.5)",,,
+reference,registry,,,Reference (registry = truth at km level),top_4_km,PK34 PK35 PK37 PK41,,,

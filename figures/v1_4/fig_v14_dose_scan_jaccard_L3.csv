@@ -1,0 +1,28 @@
+axis,level_pct,policy,metric,mean,p2_5,p97_5,replicates_defined
+a: PK shift,0,B fail-safe hybrid,scan_jaccard_L3,1,1,1,1000
+a: PK shift,0,C ungated best candidate,scan_jaccard_L3,1,1,1,1000
+a: PK shift,0,D nominal PK only,scan_jaccard_L3,1,1,1,1000
+a: PK shift,5,B fail-safe hybrid,scan_jaccard_L3,0.770967,0.2,1,1000
+a: PK shift,5,C ungated best candidate,scan_jaccard_L3,0.781067,0.5,1,1000
+a: PK shift,5,D nominal PK only,scan_jaccard_L3,0.770967,0.2,1,1000
+a: PK shift,10,B fail-safe hybrid,scan_jaccard_L3,0.703933,0.2,1,1000
+a: PK shift,10,C ungated best candidate,scan_jaccard_L3,0.7224,0.2,1,1000
+a: PK shift,10,D nominal PK only,scan_jaccard_L3,0.703933,0.2,1,1000
+a: PK shift,15,B fail-safe hybrid,scan_jaccard_L3,0.669833,0.2,1,1000
+a: PK shift,15,C ungated best candidate,scan_jaccard_L3,0.6955,0.2,1,1000
+a: PK shift,15,D nominal PK only,scan_jaccard_L3,0.669833,0.2,1,1000
+a: PK shift,20,B fail-safe hybrid,scan_jaccard_L3,0.6632,0.2,1,1000
+a: PK shift,20,C ungated best candidate,scan_jaccard_L3,0.681733,0.2,1,1000
+a: PK shift,20,D nominal PK only,scan_jaccard_L3,0.6632,0.2,1,1000
+b: missing PK,0,A accepted only (diagnostic),scan_jaccard_L3,0,0,0,1000
+b: missing PK,0,B fail-safe hybrid,scan_jaccard_L3,1,1,1,1000
+b: missing PK,0,C ungated best candidate,scan_jaccard_L3,1,1,1,1000
+b: missing PK,0,D nominal PK only,scan_jaccard_L3,1,1,1,1000
+b: missing PK,5,A accepted only (diagnostic),scan_jaccard_L3,0,0,0,1000
+b: missing PK,5,B fail-safe hybrid,scan_jaccard_L3,0.799567,0.2,1,1000
+b: missing PK,5,C ungated best candidate,scan_jaccard_L3,0.824567,0.2,1,1000
+b: missing PK,5,D nominal PK only,scan_jaccard_L3,0.827433,0.2,1,1000
+b: missing PK,10,A accepted only (diagnostic),scan_jaccard_L3,0,0,0,1000
+b: missing PK,10,B fail-safe hybrid,scan_jaccard_L3,0.680033,0.2,1,1000
+b: missing PK,10,C ungated best candidate,scan_jaccard_L3,0.712567,0.2,1,1000
+b: missing PK,10,D nominal PK only,scan_jaccard_L3,0.738733,0.2,1,1000

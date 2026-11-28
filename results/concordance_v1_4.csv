@@ -1,0 +1,22 @@
+item,location,printed,source,filter,column,computed,abs_diff,tolerance,status
+sub-S2 N,specification control (location in manuscript to be added),44,macro_subsections_v1_4.csv,subsection=sub-S2;statistic=N,value,44,0,0.02,pass
+sub-S2 mu,specification control (location in manuscript to be added),"25,14",macro_subsections_v1_4.csv,subsection=sub-S2;statistic=mu,value,25.1362,0,0.02,pass
+sub-S2 Tc,specification control (location in manuscript to be added),"12,24",macro_subsections_v1_4.csv,subsection=sub-S2;statistic=Tc,value,12.2403,0,0.02,pass
+sub-S2 LCB95,specification control (location in manuscript to be added),"11,55",macro_subsections_v1_4.csv,subsection=sub-S2;statistic=LCB,value,11.5523,0,0.02,pass
+sub-S2 p_Bonf,specification control (location in manuscript to be added),"5,60 x 10^-5",macro_subsections_v1_4.csv,subsection=sub-S2;statistic=p_bonf,value,5.59619e-05,0,0.02,pass
+sub-S1 N,specification control (location in manuscript to be added),8,macro_subsections_v1_4.csv,subsection=sub-S1;statistic=N,value,8,0,0.02,pass
+sub-S1 mu,specification control (location in manuscript to be added),"27,41",macro_subsections_v1_4.csv,subsection=sub-S1;statistic=mu,value,27.4128,0,0.02,pass
+sub-S1 p_Bonf,specification control (location in manuscript to be added),"2,67 x 10^-6",macro_subsections_v1_4.csv,subsection=sub-S1;statistic=p_bonf,value,2.67382e-06,0,0.02,pass
+sub-S3 N,specification control (location in manuscript to be added),30,macro_subsections_v1_4.csv,subsection=sub-S3;statistic=N,value,30,0,0.02,pass
+sub-S3 mu,specification control (location in manuscript to be added),"29,45",macro_subsections_v1_4.csv,subsection=sub-S3;statistic=mu,value,29.451,0,0.02,pass
+sub-S3 p_Bonf,specification control (location in manuscript to be added),"1,00",macro_subsections_v1_4.csv,subsection=sub-S3;statistic=p_bonf,value,1,0,0.02,pass
+RR corridor,specification control (location in manuscript to be added),"0,580",nonstationarity_v1_4.csv,zone=corridor PK 27-42;variable=crashes;statistic=RR,value,0.580357,0,0.02,pass
+RR corridor low,specification control (location in manuscript to be added),"0,350",nonstationarity_v1_4.csv,zone=corridor PK 27-42;variable=crashes;statistic=RR 95% low (exact),value,0.349801,0,0.02,pass
+RR corridor high,specification control (location in manuscript to be added),"0,940",nonstationarity_v1_4.csv,zone=corridor PK 27-42;variable=crashes;statistic=RR 95% high (exact),value,0.939741,0,0.02,pass
+RR PK 33-35,specification control (location in manuscript to be added),"0,400",nonstationarity_v1_4.csv,zone=PK 33-35;variable=crashes;statistic=RR,value,0.4,0,0.02,pass
+RR PK 33-35 low,specification control (location in manuscript to be added),"0,156",nonstationarity_v1_4.csv,zone=PK 33-35;variable=crashes;statistic=RR 95% low (exact),value,0.155953,0,0.02,pass
+RR PK 33-35 high,specification control (location in manuscript to be added),"0,915",nonstationarity_v1_4.csv,zone=PK 33-35;variable=crashes;statistic=RR 95% high (exact),value,0.914837,0,0.02,pass
+S1 accepted,specification control (location in manuscript to be added),"10,1",ablation_v1_3.csv,"scenario=S1;configuration=Full DSDA, junction pass ON;metric=accepted",mean,10.07,0,0.02,pass
+S1 conditional median,specification control (location in manuscript to be added),"108,7",ablation_v1_3.csv,"scenario=S1;configuration=Full DSDA, junction pass ON;metric=cond_median",mean,108.721,0,0.02,pass
+S1 inclusive error,specification control (location in manuscript to be added),"458,2",ablation_v1_3.csv,"scenario=S1;configuration=Full DSDA, junction pass ON;metric=incl_mean",mean,458.157,0,0.02,pass
+S1 nominal PK,specification control (location in manuscript to be added),"286,7",ablation_v1_3.csv,scenario=S1;configuration=Nominal PK post (no geocoding);metric=incl_mean,mean,286.658,0,0.02,pass
