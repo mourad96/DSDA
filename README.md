@@ -167,6 +167,27 @@ Task 4 needs only `data/rr27_82_anonymized.csv`; Tasks 2 and 3 read the cache wr
 Task 1 (`results/_cache/`, not versioned). Crash positions inside each kilometre are
 simulated: Tasks 1 to 3 measure how DSDA behaves on the real OSM graph, not field accuracy.
 
+### Protocol v1.4: diagnostic extension (no v1.3 code modified)
+
+`testbed/PROTOCOL_v1.4.md` (frozen before any v1.4 computation; changes in
+`CHANGELOG_PROTOCOL.md`) adds Policy D (nominal PK only) with paired differences,
+a dose-response on PK shift and missing PK, a hectometric scenario, a priori DGPC
+sub-sections with exact binomial tests, the frequency scan as formal Tier 1, a
+multi-origin holdout and a non-stationarity appendix. One master script
+regenerates every v1.4 table, figure, control and the manifest:
+
+```bash
+python scripts/run_all_v14.py              # reuses the v1.3 simulation cache when present
+python scripts/run_all_v14.py --with-v13   # reruns the v1.3 pipeline first
+```
+
+Outputs: `results/*_v1_4.csv` (with `.md` companions), `results/checks_v1_4.csv`
+(controls of the specification and non-regression), `results/concordance_v1_4.csv`
+(manuscript numbers listed in `manuscript/concordance_items_v1_4.csv`),
+`results/testbed_v14_manifest.json`, and `figures/v1_4/` (one PNG at 3,346 px and
+one CSV per figure). Each row is labelled confirmatory (frozen parameters,
+a priori sub-sections), exploratory, or diagnostic bound (Policy A).
+
 ---
 
 ## 7. Tests

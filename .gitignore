@@ -27,3 +27,6 @@ htmlcov/
 
 # Regenerable simulation cache (scripts/testbed_v13.py)
 results/_cache/
+
+# Local list of identifying terms for scripts/anonymity_audit_v14.py (never committed)
+.anonymity_terms

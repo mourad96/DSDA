@@ -1,5 +1,16 @@
 # Testbed outputs (RR27, controlled OpenStreetMap testbed)
 
+## Protocol v1.4 (`testbed/PROTOCOL_v1.4.md`; master script `scripts/run_all_v14.py`)
+
+- `end_to_end_hrrs_v1_4.csv`: policies A (diagnostic), B, C, D and paired differences B - D, C - D (section 1).
+- `dose_response_v1_4.csv`: PK shift and missing PK on separate axes (section 2).
+- `hectometric_v1_4.csv`: hectometric records, grids of 500 m and 100 m (section 3).
+- `macro_subsections_v1_4.csv`: DGPC sub-sections, exact conditional binomial tests (section 5).
+- `scan_tier1_v1_4.csv`: frequency scan as formal Tier 1 and secondary diagnostics (section 6).
+- `holdout_v1_4.csv`: multi-origin holdout with bootstrap intervals (section 7).
+- `nonstationarity_v1_4.csv`: quasi-Poisson trends and rate ratios (section 8).
+- `checks_v1_4.csv`, `concordance_v1_4.csv`, `anonymity_audit_v1_4.csv`, `testbed_v14_manifest.json` (section 9).
+
 ## Protocol v1.3 (82 crashes, DSDA to HRRS; `testbed/PROTOCOL_v1.3.md`)
 
 - `ablation_v1_3.csv` / `.md` (Task 1): DSDA configurations and baselines, S0/S1/S2,
