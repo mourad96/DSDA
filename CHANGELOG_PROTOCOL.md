@@ -2,6 +2,26 @@
 
 Dates are UTC. Each version is frozen before the results it governs are computed.
 
+## v1.4.1 (2026-11-30): concordance release, protocol unchanged
+
+- No analysis code, parameter or result of v1.4 is modified; the v1.4 tables,
+  figures and controls are regenerated identically by `scripts/run_all_v14.py`.
+- New: `scripts/manuscript_values_v14.py` writes `results/manuscript_derived_v1_4.csv`
+  (values the manuscript derives from the result files, and design parameters read
+  from the code and the run outputs); facts of the institutional registry, which is
+  not distributed, go to `results/_cache/` (not versioned).
+- New: `manuscript/concordance_items_v1_4_manuscript.csv`, every number of the final
+  manuscript and appendices against its CSV source; `scripts/concordance_v14.py`
+  reads both items files (rounding half up to the printed decimals, tolerance 0.02)
+  and writes `results/concordance_v1_4.csv`: 0 discrepancy. The 25 registry facts
+  are checked where the registry is available and reported as not checked in a
+  public copy, without failing the run.
+- New: `manuscript/concordance_coverage_v1_4.csv` classifies every numeric token of
+  the manuscript and appendices (verified, or label, year, citation, unit, convention);
+  counts in `results/concordance_coverage_v1_4.csv`; no token left unclassified.
+- Manifest: `working_tree_clean` is now read before the run, since the run rewrites
+  tracked output files.
+
 ## v1.4 (2026-11-28)
 
 - New: Policy D (nominal PK only) and paired differences B - D, C - D

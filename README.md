@@ -183,8 +183,11 @@ python scripts/run_all_v14.py --with-v13   # reruns the v1.3 pipeline first
 
 Outputs: `results/*_v1_4.csv` (with `.md` companions), `results/checks_v1_4.csv`
 (controls of the specification and non-regression), `results/concordance_v1_4.csv`
-(manuscript numbers listed in `manuscript/concordance_items_v1_4.csv`),
-`results/testbed_v14_manifest.json`, and `figures/v1_4/` (one PNG at 3,346 px and
+(every number of the manuscript and appendices, listed in
+`manuscript/concordance_items_v1_4.csv` and `manuscript/concordance_items_v1_4_manuscript.csv`,
+against its CSV source; derived values in `results/manuscript_derived_v1_4.csv`),
+`results/concordance_coverage_v1_4.csv` (every numeric token of the manuscript,
+verified or classified as a non-computed number), `results/testbed_v14_manifest.json`, and `figures/v1_4/` (one PNG at 3,346 px and
 one CSV per figure). Each row is labelled confirmatory (frozen parameters,
 a priori sub-sections), exploratory, or diagnostic bound (Policy A).
 

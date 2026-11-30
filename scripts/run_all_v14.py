@@ -25,11 +25,13 @@ PY = [sys.executable, "-W", "ignore"]
 V13 = ["scripts/testbed_v13.py", "scripts/sensitivity_sigma_cs.py", "scripts/end_to_end_hrrs.py",
        "scripts/hrrs_stage2_audit.py"]
 V14 = ["scripts/registry_v14.py", "scripts/end_to_end_v14.py", "scripts/dose_response_v14.py",
-       "scripts/hectometric_v14.py", "scripts/figures_v14.py", "scripts/checks_v14.py", "scripts/concordance_v14.py",
+       "scripts/hectometric_v14.py", "scripts/figures_v14.py", "scripts/checks_v14.py", "scripts/manuscript_values_v14.py",
+       "scripts/concordance_v14.py",
        "scripts/anonymity_audit_v14.py"]
 OUTPUTS = ["results/macro_subsections_v1_4.csv", "results/scan_tier1_v1_4.csv", "results/holdout_v1_4.csv",
            "results/nonstationarity_v1_4.csv", "results/end_to_end_hrrs_v1_4.csv", "results/dose_response_v1_4.csv",
-           "results/hectometric_v1_4.csv", "results/checks_v1_4.csv", "results/concordance_v1_4.csv",
+           "results/hectometric_v1_4.csv", "results/checks_v1_4.csv", "results/manuscript_derived_v1_4.csv",
+           "results/concordance_v1_4.csv", "results/concordance_coverage_v1_4.csv",
            "results/anonymity_audit_v1_4.csv"]
 
 
@@ -46,6 +48,7 @@ def main() -> None:
     ap.add_argument("--with-v13", action="store_true")
     a = ap.parse_args()
     start = dt.datetime.now(dt.timezone.utc)
+    clean_at_start = git("status", "--porcelain", "--untracked-files=no") == ""   # before the run rewrites tracked outputs
     steps = (V13 if a.with_v13 or not (ROOT / "results" / "_cache" / "testbed_v13.npz").exists() else []) + V14
     log = []
     for s in steps:
@@ -65,7 +68,7 @@ def main() -> None:
         "run_started_utc": start.isoformat(timespec="seconds"),
         "run_finished_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "code_commit": git("rev-parse", "HEAD"),
-        "working_tree_clean": git("status", "--porcelain", "--untracked-files=no") == "",
+        "working_tree_clean": clean_at_start,
         "steps": log,
         "base_seed": 2026, "replicates": 1000, "null_draws": 10000, "oss_scan_draws_in_loops": 2000,
         "holdout_bootstrap": 2000, "oss_rate_ratio_bootstrap": 10000,

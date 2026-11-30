@@ -10,6 +10,13 @@
 - `holdout_v1_4.csv`: multi-origin holdout with bootstrap intervals (section 7).
 - `nonstationarity_v1_4.csv`: quasi-Poisson trends and rate ratios (section 8).
 - `checks_v1_4.csv`, `concordance_v1_4.csv`, `anonymity_audit_v1_4.csv`, `testbed_v14_manifest.json` (section 9).
+- `manuscript_derived_v1_4.csv`: values the manuscript derives from the result files (ratios, registry profile,
+  expected cluster counts, testbed facts) and design parameters read from the code and the run outputs,
+  with their formulas; read by the concordance with `manuscript/concordance_items_v1_4_manuscript.csv`
+  (every number of the manuscript and appendices).
+- `concordance_coverage_v1_4.csv`: category counts of every numeric token of the manuscript and appendices
+  (`manuscript/concordance_coverage_v1_4.csv`): verified against a CSV source, or a non-computed number
+  (label, year, citation, file name, unit, convention).
 
 ## Protocol v1.3 (82 crashes, DSDA to HRRS; `testbed/PROTOCOL_v1.3.md`)
 
