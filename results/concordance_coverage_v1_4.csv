@@ -1,0 +1,20 @@
+category,appendices,manuscript,total
+verified against a CSV source,1090,991,2081
+"label (table, section, figure, equation, version, scenario or rule number)",162,208,370
+"label (symbol subscript, index, rank or sub-section name)",62,69,131
+location label (kilometre post),50,75,125
+"year (citation, study period or date)",46,55,101
+citation number,9,50,59
+"file name, image or layout attribute",34,24,58
+mathematical constant or unit in a definition (not a computed value),23,31,54
+road name (RR27),12,29,41
+"statistical convention (confidence level, interval percentiles, sidedness)",13,26,39
+commit identifier (updated by the authors for v1.4.1),13,11,24
+date or time,13,7,20
+reference or standard number,3,9,12
+decision rule defined in the manuscript (practical equivalence margin),0,9,9
+"road description (cross-section, speed limit, grade)",0,6,6
+guideline resolution cited from the literature,0,2,2
+simulation design constant (one-post PK shift),1,1,2
+descriptive statement (all records are real counts),1,0,1
+all numeric tokens,1532,1603,3135

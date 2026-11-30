@@ -1,8 +1,8 @@
 {
   "protocol_version": "1.4",
-  "run_started_utc": "2026-11-28T19:41:23+00:00",
-  "run_finished_utc": "2026-11-28T19:51:52+00:00",
-  "code_commit": "71dc18c5f9f6b054320b2ff533ba3fd69fe84622",
+  "run_started_utc": "2026-11-30T07:46:03+00:00",
+  "run_finished_utc": "2026-11-30T07:56:53+00:00",
+  "code_commit": "c75423990cf0c14039443bbd72dc95d6d8964621",
   "working_tree_clean": true,
   "steps": [
     {
@@ -27,6 +27,10 @@
     },
     {
       "step": "scripts/checks_v14.py",
+      "exit_code": 0
+    },
+    {
+      "step": "scripts/manuscript_values_v14.py",
       "exit_code": 0
     },
     {
@@ -69,7 +73,8 @@
     "scripts/hectometric_v14.py": "b3b3b58160ba5d9c62c05579f2ee4732d7eb73ea84fb3492dd1d6c91a5e67136",
     "scripts/figures_v14.py": "1380df538a7eafbf149907cc1bbd947abd06af3f1926399495b2f97947108a97",
     "scripts/checks_v14.py": "667654ee2483eed9ffb736d759d734582edff606ce20385a4388254d53cecd7e",
-    "scripts/concordance_v14.py": "10da2661e5bccc6c8fac50ea9488e4445ef89503c9ca9d5393793db31a89bebe",
+    "scripts/manuscript_values_v14.py": "654edbd7c2f20d8db911c06cfe596020a06d2e72e22abe6ebeeb8623e9095fac",
+    "scripts/concordance_v14.py": "0fee4c57b8433f5260dd5d117628edbb84536173c450fea378f854e02c0902dc",
     "scripts/anonymity_audit_v14.py": "61d9216e6e16cea3adf90456c81ff3ab942f261afa2f406842c3f97c07412d2e",
     "scripts/common_v14.py": "d0617813d982bb923563e5be8f418e40c828d34c140dfa14c08a0572dcdf2622",
     "scripts/sim_v14.py": "aa828aa98a30000fb56ac23daf0d4bf951aa831901dc64021fe8f5c24074aa84",
@@ -85,7 +90,9 @@
     "results/dose_response_v1_4.csv": "e36c4614b0fc20f1d46ca2980a22ad70c61507f5f682bae3c93c4530b1380237",
     "results/hectometric_v1_4.csv": "37190e9a0360c76b473c44b3e90e71547e58614ce76069779e62dbed57a7ed09",
     "results/checks_v1_4.csv": "6c4657fcb54988904fc7bf484dfa0d6f663a9fdb1f1e8ed8ff6192a362019471",
-    "results/concordance_v1_4.csv": "bd6fd64258f0b394af706abfe9a5eb934e3965d197592427a357fea4ad5091c5",
+    "results/manuscript_derived_v1_4.csv": "ef3db112c2c5d671348282b3164fb6d6479daca5bb2aa8f845d2524851fcc6e9",
+    "results/concordance_v1_4.csv": "b41f336e3973a005dc7db6897fcf22791e31c4ec63b60475d0207d862db903c0",
+    "results/concordance_coverage_v1_4.csv": "73da27d9d30019a9da892c70899d8ae32e2198cfa08a214b72dd8f8a57a60d07",
     "results/anonymity_audit_v1_4.csv": "6ac5c09cd2a73dcecd63ad772d2ae91b65de7cd8db7e5eab6d9ce99ded099e5c"
   },
   "figures_sha256": {

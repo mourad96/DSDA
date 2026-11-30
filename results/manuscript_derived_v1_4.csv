@@ -1,0 +1,464 @@
+key,value,formula
+corridor_crashes,82,rows of data/rr27_82_anonymized.csv
+corridor_fatal_crashes,26,crashes with at least one fatality
+corridor_fatalities,40,sum of fatalities
+corridor_injured,150,sum of injured
+corridor_total_casualties,190,fatalities + injured
+corridor_oss,550,sum of OSS = 10 F + I
+corridor_E,9.0280341,sum of E_k (1e8 veh-km)
+corridor_aadt_length_weighted,17176.625,length-weighted AADT over the 16 posts
+corridor_IG,6.707317073,OSS / N
+corridor_Ta,9.082819038,N / E
+active_posts,13,posts with at least one crash
+pk27_aadt,18375,AADT of the post
+pk27_E,0.60361875,E_k
+pk27_N,6,crashes
+pk27_Nf,1,fatal crashes
+pk27_F,1,fatalities
+pk27_I,11,injured
+pk27_OSS,21,OSS
+pk27_IG,3.5,OSS / N
+pk27_Ta,9.940049079,N / E_k
+pk28_aadt,18375,AADT of the post
+pk28_E,0.60361875,E_k
+pk28_N,0,crashes
+pk28_Nf,0,fatal crashes
+pk28_F,0,fatalities
+pk28_I,0,injured
+pk28_OSS,0,OSS
+pk28_IG,nan,OSS / N
+pk28_Ta,0,N / E_k
+pk29_aadt,18375,AADT of the post
+pk29_E,0.60361875,E_k
+pk29_N,0,crashes
+pk29_Nf,0,fatal crashes
+pk29_F,0,fatalities
+pk29_I,0,injured
+pk29_OSS,0,OSS
+pk29_IG,nan,OSS / N
+pk29_Ta,0,N / E_k
+pk30_aadt,18375,AADT of the post
+pk30_E,0.60361875,E_k
+pk30_N,0,crashes
+pk30_Nf,0,fatal crashes
+pk30_F,0,fatalities
+pk30_I,0,injured
+pk30_OSS,0,OSS
+pk30_IG,nan,OSS / N
+pk30_Ta,0,N / E_k
+pk31_aadt,18375,AADT of the post
+pk31_E,0.60361875,E_k
+pk31_N,2,crashes
+pk31_Nf,0,fatal crashes
+pk31_F,0,fatalities
+pk31_I,4,injured
+pk31_OSS,4,OSS
+pk31_IG,2,OSS / N
+pk31_Ta,3.313349693,N / E_k
+pk32_aadt,16849,AADT of the post
+pk32_E,0.55348965,E_k
+pk32_N,3,crashes
+pk32_Nf,2,fatal crashes
+pk32_F,3,fatalities
+pk32_I,6,injured
+pk32_OSS,36,OSS
+pk32_IG,12,OSS / N
+pk32_Ta,5.420155553,N / E_k
+pk33_aadt,16849,AADT of the post
+pk33_E,0.55348965,E_k
+pk33_N,8,crashes
+pk33_Nf,6,fatal crashes
+pk33_F,9,fatalities
+pk33_I,12,injured
+pk33_OSS,102,OSS
+pk33_IG,12.75,OSS / N
+pk33_Ta,14.45374814,N / E_k
+pk34_aadt,16849,AADT of the post
+pk34_E,0.55348965,E_k
+pk34_N,14,crashes
+pk34_Nf,3,fatal crashes
+pk34_F,5,fatalities
+pk34_I,28,injured
+pk34_OSS,78,OSS
+pk34_IG,5.571428571,OSS / N
+pk34_Ta,25.29405925,N / E_k
+pk35_aadt,16849,AADT of the post
+pk35_E,0.55348965,E_k
+pk35_N,11,crashes
+pk35_Nf,2,fatal crashes
+pk35_F,4,fatalities
+pk35_I,33,injured
+pk35_OSS,73,OSS
+pk35_IG,6.636363636,OSS / N
+pk35_Ta,19.87390369,N / E_k
+pk36_aadt,16849,AADT of the post
+pk36_E,0.55348965,E_k
+pk36_N,8,crashes
+pk36_Nf,1,fatal crashes
+pk36_F,1,fatalities
+pk36_I,16,injured
+pk36_OSS,26,OSS
+pk36_IG,3.25,OSS / N
+pk36_Ta,14.45374814,N / E_k
+pk37_aadt,16451,AADT of the post
+pk37_E,0.54041535,E_k
+pk37_N,12,crashes
+pk37_Nf,4,fatal crashes
+pk37_F,4,fatalities
+pk37_I,16,injured
+pk37_OSS,56,OSS
+pk37_IG,4.666666667,OSS / N
+pk37_Ta,22.20514277,N / E_k
+pk38_aadt,16451,AADT of the post
+pk38_E,0.54041535,E_k
+pk38_N,3,crashes
+pk38_Nf,0,fatal crashes
+pk38_F,0,fatalities
+pk38_I,4,injured
+pk38_OSS,4,OSS
+pk38_IG,1.333333333,OSS / N
+pk38_Ta,5.551285692,N / E_k
+pk39_aadt,16451,AADT of the post
+pk39_E,0.54041535,E_k
+pk39_N,3,crashes
+pk39_Nf,1,fatal crashes
+pk39_F,2,fatalities
+pk39_I,5,injured
+pk39_OSS,25,OSS
+pk39_IG,8.333333333,OSS / N
+pk39_Ta,5.551285692,N / E_k
+pk40_aadt,16451,AADT of the post
+pk40_E,0.54041535,E_k
+pk40_N,2,crashes
+pk40_Nf,0,fatal crashes
+pk40_F,0,fatalities
+pk40_I,4,injured
+pk40_OSS,4,OSS
+pk40_IG,2,OSS / N
+pk40_Ta,3.700857128,N / E_k
+pk41_aadt,16451,AADT of the post
+pk41_E,0.54041535,E_k
+pk41_N,8,crashes
+pk41_Nf,5,fatal crashes
+pk41_F,10,fatalities
+pk41_I,7,injured
+pk41_OSS,107,OSS
+pk41_IG,13.375,OSS / N
+pk41_Ta,14.80342851,N / E_k
+pk42_aadt,16451,AADT of the post
+pk42_E,0.54041535,E_k
+pk42_N,2,crashes
+pk42_Nf,1,fatal crashes
+pk42_F,1,fatalities
+pk42_I,4,injured
+pk42_OSS,14,OSS
+pk42_IG,7,OSS / N
+pk42_Ta,3.700857128,N / E_k
+sub-S1_fatal_crashes,1,fatal crashes in the sub-section
+sub-S1_fatalities,1,fatalities
+sub-S1_injured,15,injured
+sub-S1_oss,25,OSS
+sub-S1_oss_share_pct,4.545454545,OSS share of the corridor (%)
+sub-S1_aadt,18375,AADT of the sub-section
+sub-S2_fatal_crashes,14,fatal crashes in the sub-section
+sub-S2_fatalities,22,fatalities
+sub-S2_injured,95,injured
+sub-S2_oss,315,OSS
+sub-S2_oss_share_pct,57.27272727,OSS share of the corridor (%)
+sub-S2_aadt,16849,AADT of the sub-section
+sub-S3_fatal_crashes,11,fatal crashes in the sub-section
+sub-S3_fatalities,17,fatalities
+sub-S3_injured,40,injured
+sub-S3_oss,210,OSS
+sub-S3_oss_share_pct,38.18181818,OSS share of the corridor (%)
+sub-S3_aadt,16451,AADT of the sub-section
+oss_weight_spearman_min,0.990245767,"Spearman rho of OSS_w against OSS_10, w in {5, 15, 20}, 13 active posts"
+oss_weight_spearman_max,0.9944444444,"idem, maximum"
+oss_weight_kendall_min,0.9525793444,"Kendall tau against OSS_10, minimum"
+oss_weight_kendall_max,0.9733333333,"idem, maximum"
+oss_weight_top5_identical,1,1 if the top-five set is the same for every weight
+cluster_pk33_35_length_km,3,window length (posts x 1 km)
+cluster_pk33_35_N,33,crashes in the window
+cluster_pk33_35_expected,15.08173899,82 E_W / E_tot
+cluster_pk33_35_fatal,11,fatal crashes in the window
+cluster_pk33_35_fatal_expected,4.782014802,26 E_W / E_tot
+cluster_pk33_35_oss,253,OSS in the window
+cluster_pk33_35_oss_expected,101.1580054,OSS_tot E_W / E_tot (randomisation mean)
+cluster_pk33_37_length_km,5,window length (posts x 1 km)
+cluster_pk33_37_N,53,crashes in the window
+cluster_pk33_37_expected,25.01748015,82 E_W / E_tot
+cluster_pk33_37_fatal,16,fatal crashes in the window
+cluster_pk33_37_fatal_expected,7.932371755,26 E_W / E_tot
+cluster_pk33_37_oss,335,OSS in the window
+cluster_pk33_37_oss_expected,167.8001717,OSS_tot E_W / E_tot (randomisation mean)
+cluster_pk33_34_length_km,2,window length (posts x 1 km)
+cluster_pk33_34_N,22,crashes in the window
+cluster_pk33_34_expected,10.05449266,82 E_W / E_tot
+cluster_pk33_34_fatal,9,fatal crashes in the window
+cluster_pk33_34_fatal_expected,3.188009868,26 E_W / E_tot
+cluster_pk33_34_oss,180,OSS in the window
+cluster_pk33_34_oss_expected,67.43867029,OSS_tot E_W / E_tot (randomisation mean)
+pk41_oss_expected_perm,53.65853659,n_41 x mean OSS (permutation mean)
+pk41_fatal_crashes,5,fatal crashes at PK 41
+pk41_fatalities,10,fatalities at PK 41
+year2007_N,15,crashes in the year
+year2007_OSS,64,OSS in the year
+year2007_N_pk33_35,8,crashes in PK 33-35
+year2007_OSS_pk33_35,42,OSS in PK 33-35
+year2008_N,14,crashes in the year
+year2008_OSS,105,OSS in the year
+year2008_N_pk33_35,6,crashes in PK 33-35
+year2008_OSS_pk33_35,40,OSS in PK 33-35
+year2009_N,7,crashes in the year
+year2009_OSS,12,OSS in the year
+year2009_N_pk33_35,4,crashes in PK 33-35
+year2009_OSS_pk33_35,7,OSS in PK 33-35
+year2010_N,10,crashes in the year
+year2010_OSS,53,OSS in the year
+year2010_N_pk33_35,4,crashes in PK 33-35
+year2010_OSS_pk33_35,24,OSS in PK 33-35
+year2011_N,10,crashes in the year
+year2011_OSS,65,OSS in the year
+year2011_N_pk33_35,3,crashes in PK 33-35
+year2011_OSS_pk33_35,42,OSS in PK 33-35
+year2012_N,8,crashes in the year
+year2012_OSS,118,OSS in the year
+year2012_N_pk33_35,4,crashes in PK 33-35
+year2012_OSS_pk33_35,80,OSS in PK 33-35
+year2013_N,9,crashes in the year
+year2013_OSS,43,OSS in the year
+year2013_N_pk33_35,2,crashes in PK 33-35
+year2013_OSS_pk33_35,6,OSS in PK 33-35
+year2014_N,3,crashes in the year
+year2014_OSS,64,OSS in the year
+year2014_N_pk33_35,0,crashes in PK 33-35
+year2014_OSS_pk33_35,0,OSS in PK 33-35
+year2015_N,6,crashes in the year
+year2015_OSS,26,OSS in the year
+year2015_N_pk33_35,2,crashes in PK 33-35
+year2015_OSS_pk33_35,12,OSS in PK 33-35
+holdout_2010_test_N,36,crashes after the origin
+holdout_2010_test_OSS,316,OSS after the origin
+holdout_2011_test_N,26,crashes after the origin
+holdout_2011_test_OSS,251,OSS after the origin
+holdout_2012_test_N,18,crashes after the origin
+holdout_2012_test_OSS,133,OSS after the origin
+S0_full_dsda_accepted_pct,16.83292683,accepted / 82 (%)
+S1_full_dsda_accepted_pct,12.2804878,accepted / 82 (%)
+S2_full_dsda_accepted_pct,8.640243902,accepted / 82 (%)
+S0_sigma150_BminusD_error_pct_of_D,-0.9052117669,(B - D) / D inclusive error (%)
+S0_sigma350_BminusD_error_pct_of_D,-10.06857482,(B - D) / D inclusive error (%)
+S1_sigma150_BminusD_error_pct_of_D,-1.481761857,(B - D) / D inclusive error (%)
+S1_sigma350_BminusD_error_pct_of_D,-5.464403015,(B - D) / D inclusive error (%)
+S2_sigma150_BminusD_error_pct_of_D,-1.190513032,(B - D) / D inclusive error (%)
+S2_sigma350_BminusD_error_pct_of_D,-3.023796098,(B - D) / D inclusive error (%)
+max_abs_BminusD_error_pct_sigma150,1.481761857,max over S0-S2 of |B - D| / D (%)
+e2e_BminusD_halfkm_min,1.84756,"min over S0-S2 of B - D half-km accuracy (pp), sigma 150"
+e2e_BminusD_halfkm_max,2.71159,"max over S0-S2 of B - D half-km accuracy (pp), sigma 150"
+e2e_A_sub_S2_min,0.2,"min over S0-S2 of Policy A sub-S2 detection (%), sigma 150"
+e2e_A_sub_S2_max,0.9,"max over S0-S2 of Policy A sub-S2 detection (%), sigma 150"
+e2e_BD_halfkm_S0S1_min,45.0707,"min of B and D half-km accuracy (%) over S0-S1, sigma 150"
+e2e_BD_halfkm_S0S1_max,52.7116,"max of B and D half-km accuracy (%) over S0-S1, sigma 150"
+e2e_BD_halfkm_S2_min,40.5567,"min of B and D half-km accuracy (%) over S2, sigma 150"
+e2e_BD_halfkm_S2_max,42.4043,"max of B and D half-km accuracy (%) over S2, sigma 150"
+dose_a_BD_sub_S2_min,100,min over axis a: PK shift of B and D sub-S2 detection (%)
+dose_b_BD_sub_S2_min,100,min over axis b: missing PK of B and D sub-S2 detection (%)
+dose_a_BD_L5_min,0.9816,min over axis a of B and D 5-km scan Jaccard
+hecto_error_reduction_S0,10.05149418,"integer-PK D error / hectometric D error, S0"
+hecto_error_reduction_S1,3.198322494,"idem, S1"
+hecto_D_L3_min,0.768897,min over S0-S2 of D jaccard_500m_L3
+hecto_D_L3_max,0.857826,max over S0-S2 of D jaccard_500m_L3
+hecto_D_L5_min,0.951798,min over S0-S2 of D jaccard_500m_L5
+hecto_D_L5_max,0.969895,max over S0-S2 of D jaccard_500m_L5
+hecto_D_R4_min,0.832625,min over S0-S2 of D recall_at_4km_500m
+hecto_D_R4_max,0.87175,max over S0-S2 of D recall_at_4km_500m
+hecto_D_J100_min,0.519637,min over S0-S2 of D jaccard_100m_L1
+hecto_D_J100_max,0.625079,max over S0-S2 of D jaccard_100m_L1
+hecto_A_jaccard_min,0,"min of Policy A Jaccard (all grids, regimes)"
+hecto_A_jaccard_max,0.0183352,"max of Policy A Jaccard (all grids, regimes)"
+gate_bound_sigma50,50.53838263,sigma sqrt(2 ln(1/0.6))
+gate_bound_sigma150,151.6151479,sigma sqrt(2 ln(1/0.6))
+gate_bound_sigma350,353.7686784,sigma sqrt(2 ln(1/0.6))
+gate_bound_factor,1.010767653,sqrt(2 ln(1/0.6))
+nominal_only_gate_radius,85.51813742,"sigma sqrt(2 ln(1/0.85)), weights (0, 1, 0)"
+proximity_min_for_gate,0.6,(0.85 - w1 - w3) / w2
+dose_level0_identical_axes,1,axis a level 0 = axis b level 0 (same configuration)
+windows_1km_L3,45,"windows of 1 to L_max cells, 1km grid"
+windows_1km_L5,70,"windows of 1 to L_max cells, 1km grid"
+cells_500m,32,cells of the 500 m grid
+cells_100m,160,cells of the 100 m grid
+corridor_crash_trend_pct,-11.7646,"100 (IRR - 1), annual crash trend (%)"
+pk33_35_crash_trend_pct,-19.9813,"100 (IRR - 1), annual crash trend (%)"
+holdout_rows,162,rows of holdout_v1_4.csv
+sensitivity_configurations,24,"distinct (scenario, sigma, gate)"
+ablation_rows,24,"distinct (scenario, configuration)"
+checks_total,37,rows of checks_v1_4.csv
+checks_passed,37,passing controls
+holdout_paired_differences,72,paired differences HRRS - comparator
+holdout_paired_including_zero,72,intervals containing 0
+junction_share_pct,34.52439024,share of simulated positions <= 30 m of a junction
+no_landmark_share_pct,58.87439024,share without a named feature <= 300 m
+osm_route_ways,93,QA report v1.2
+osm_centerline_km,26.68,QA report v1.2
+osm_junctions,191,QA report v1.2
+osm_named_indexable,505,QA report v1.2
+osm_places,10,QA report v1.2
+osm_candidate_nodes,539,QA report v1.2
+osm_nodes_on_rr27,250,QA report v1.2
+calibration_s_origin_m,4463,QA report v1.2
+origin_offset_m,6.8,"QA report v1.2, calibration anchors"
+maamoura_offset_km,1.4702,QA report v1.2 (m / 1000)
+posts_with_node_within_gate_radius,11,posts with a GIS node within 85.5 m
+crashes_at_posts_within_gate_radius,44,registry crashes at those posts
+pk27_named_feature_cover_pct,100,share of the km with a named feature within 300 m (10 m steps)
+pk28_named_feature_cover_pct,99,share of the km with a named feature within 300 m (10 m steps)
+pk29_named_feature_cover_pct,75,share of the km with a named feature within 300 m (10 m steps)
+pk30_named_feature_cover_pct,59,share of the km with a named feature within 300 m (10 m steps)
+pk31_named_feature_cover_pct,0,share of the km with a named feature within 300 m (10 m steps)
+pk32_named_feature_cover_pct,0,share of the km with a named feature within 300 m (10 m steps)
+pk33_named_feature_cover_pct,0,share of the km with a named feature within 300 m (10 m steps)
+pk34_named_feature_cover_pct,0,share of the km with a named feature within 300 m (10 m steps)
+pk35_named_feature_cover_pct,0,share of the km with a named feature within 300 m (10 m steps)
+pk36_named_feature_cover_pct,66,share of the km with a named feature within 300 m (10 m steps)
+pk37_named_feature_cover_pct,61,share of the km with a named feature within 300 m (10 m steps)
+pk38_named_feature_cover_pct,32,share of the km with a named feature within 300 m (10 m steps)
+pk39_named_feature_cover_pct,73,share of the km with a named feature within 300 m (10 m steps)
+pk40_named_feature_cover_pct,97,share of the km with a named feature within 300 m (10 m steps)
+pk41_named_feature_cover_pct,100,share of the km with a named feature within 300 m (10 m steps)
+pk42_named_feature_cover_pct,100,share of the km with a named feature within 300 m (10 m steps)
+accepted_in_pk33_35_max_over_scenarios,0,max over S0-S2 and sigma of mean accepted crashes at PK 33-35
+param_w1,0.5,"dsda/models.py, DSDAParameters"
+param_w2,0.375,"dsda/models.py, DSDAParameters"
+param_w3,0.125,"dsda/models.py, DSDAParameters"
+param_sigma_m,150,"dsda/models.py, DSDAParameters"
+param_rmax_m,500,"dsda/models.py, DSDAParameters"
+param_gate_cs,0.85,"dsda/models.py, DSDAParameters"
+param_w1_fallback,0.875,"DSDAParameters.fallback_weights (w1 + w2, 0, w3)"
+param_w2_fallback,0,"DSDAParameters.fallback_weights (w1 + w2, 0, w3)"
+param_w3_fallback,0.125,"DSDAParameters.fallback_weights (w1 + w2, 0, w3)"
+param_w1_eff_junction_lrs,0.625,"intersection pass, LRS mode: w1 + w3"
+param_w1_eff_junction_fallback,1,"intersection pass, fallback mode: w1 + w2 + w3"
+param_sigma_grid_150,150,testbed_v13.SIGMAS
+param_sigma_grid_250,250,testbed_v13.SIGMAS
+param_sigma_grid_350,350,testbed_v13.SIGMAS
+param_replicates,1000,testbed_v13.REPLICATES
+param_base_seed,2026,testbed_v13.BASE_SEED
+param_sqrt_replicates,31.6227766,sqrt(replicates)
+param_junction_radius_m,30,testbed_v13.JUNCTION_RADIUS_M
+param_landmark_radius_m,300,osm_testbed.LANDMARK_RADIUS_M
+param_feature_buffer_m,700,osm_testbed.FEATURE_BUFFER_M
+param_S0_p_omit_pct,0,testbed_v13.SCENARIOS (%)
+param_S0_p_sub_pct,0,testbed_v13.SCENARIOS (%)
+param_S0_p_typo_pct,0,testbed_v13.SCENARIOS (%)
+param_S0_p_pk_shift_pct,0,testbed_v13.SCENARIOS (%)
+param_S0_p_pk_missing_pct,0,testbed_v13.SCENARIOS (%)
+param_S0_p_gis_gap_pct,0,testbed_v13.SCENARIOS (%)
+param_S0_p_j_omit_pct,0,testbed_v13.SCENARIOS (%)
+param_S0_p_j_fp_pct,0,testbed_v13.SCENARIOS (%)
+param_S1_p_omit_pct,15,testbed_v13.SCENARIOS (%)
+param_S1_p_sub_pct,5,testbed_v13.SCENARIOS (%)
+param_S1_p_typo_pct,25,testbed_v13.SCENARIOS (%)
+param_S1_p_pk_shift_pct,5,testbed_v13.SCENARIOS (%)
+param_S1_p_pk_missing_pct,5,testbed_v13.SCENARIOS (%)
+param_S1_p_gis_gap_pct,10,testbed_v13.SCENARIOS (%)
+param_S1_p_j_omit_pct,10,testbed_v13.SCENARIOS (%)
+param_S1_p_j_fp_pct,5,testbed_v13.SCENARIOS (%)
+param_S2_p_omit_pct,30,testbed_v13.SCENARIOS (%)
+param_S2_p_sub_pct,10,testbed_v13.SCENARIOS (%)
+param_S2_p_typo_pct,50,testbed_v13.SCENARIOS (%)
+param_S2_p_pk_shift_pct,10,testbed_v13.SCENARIOS (%)
+param_S2_p_pk_missing_pct,10,testbed_v13.SCENARIOS (%)
+param_S2_p_gis_gap_pct,20,testbed_v13.SCENARIOS (%)
+param_S2_p_j_omit_pct,20,testbed_v13.SCENARIOS (%)
+param_S2_p_j_fp_pct,10,testbed_v13.SCENARIOS (%)
+param_abl_full_dsda_junction_pass_on_w1,0.5,testbed_v13.CONFIGS
+param_abl_full_dsda_junction_pass_on_w2,0.375,testbed_v13.CONFIGS
+param_abl_full_dsda_junction_pass_on_w3,0.125,testbed_v13.CONFIGS
+param_abl_full_dsda_junction_pass_off_w1,0.5,testbed_v13.CONFIGS
+param_abl_full_dsda_junction_pass_off_w2,0.375,testbed_v13.CONFIGS
+param_abl_full_dsda_junction_pass_off_w3,0.125,testbed_v13.CONFIGS
+param_abl_toponymy_only_w1,1,testbed_v13.CONFIGS
+param_abl_toponymy_only_w2,0,testbed_v13.CONFIGS
+param_abl_toponymy_only_w3,0,testbed_v13.CONFIGS
+param_abl_without_topology_w1,0.571,testbed_v13.CONFIGS
+param_abl_without_topology_w2,0.429,testbed_v13.CONFIGS
+param_abl_without_topology_w3,0,testbed_v13.CONFIGS
+param_abl_without_proximity_w1,0.8,testbed_v13.CONFIGS
+param_abl_without_proximity_w2,0,testbed_v13.CONFIGS
+param_abl_without_proximity_w3,0.2,testbed_v13.CONFIGS
+param_abl_nominal_lrs_pk_only_w1,0,testbed_v13.CONFIGS
+param_abl_nominal_lrs_pk_only_w2,1,testbed_v13.CONFIGS
+param_abl_nominal_lrs_pk_only_w3,0,testbed_v13.CONFIGS
+param_abl_w1_min,0,range over testbed_v13.CONFIGS
+param_abl_w1_max,1,range over testbed_v13.CONFIGS
+param_abl_w2_min,0,range over testbed_v13.CONFIGS
+param_abl_w2_max,1,range over testbed_v13.CONFIGS
+param_abl_w3_min,0,range over testbed_v13.CONFIGS
+param_abl_w3_max,0.2,range over testbed_v13.CONFIGS
+param_hecto_sigma_50,50,"hectometric_v14.SETTINGS (sigma, R_max)"
+param_hecto_sigma_50_rmax_m,150,"hectometric_v14.SETTINGS (sigma, R_max)"
+param_hecto_sigma_150,150,"hectometric_v14.SETTINGS (sigma, R_max)"
+param_hecto_sigma_150_rmax_m,500,"hectometric_v14.SETTINGS (sigma, R_max)"
+param_hecto_shift_m,100,"sim_v14.make_events_hecto, shift_km"
+param_null_draws,10000,dsda/hrrs_v14.py NULL_DRAWS
+param_null_seed,2026,dsda/hrrs_v14.py NULL_SEED
+param_grid_500m_m,500,dsda/hrrs_v14.py RESOLUTIONS
+param_grid_100m_m,100,dsda/hrrs_v14.py RESOLUTIONS
+param_lrs_half_resolution_m,500,half of the 1 km post spacing
+param_hecto_half_resolution_m,50,half of the 100 m post spacing
+param_cell_1km_km,1,dsda/hrrs_v14.py RESOLUTIONS
+param_alpha,0.05,dsda/hrrs_v14.py ALPHA
+param_z_crit,1.645,dsda/hrrs.py Z_CRIT
+param_years,9,dsda/hrrs.py YEARS
+param_t_mean,9.08,dsda/hrrs.py T_MEAN_REGISTRY
+param_gate_grid_min,0.7,sensitivity_sigma_cs.GATES_S1
+param_gate_grid_max,0.95,sensitivity_sigma_cs.GATES_S1
+param_holdout_budget_3_km,3,registry_v14.BUDGETS
+param_holdout_budget_4_km,4,registry_v14.BUDGETS
+param_holdout_budget_5_km,5,registry_v14.BUDGETS
+param_holdout_bootstrap,2000,testbed_v14_manifest.json
+param_oss_rr_bootstrap,10000,testbed_v14_manifest.json
+param_lmax_3_km,3,L_max of the formal scans (scan_tier1_v1_4.csv)
+param_lmax_5_km,5,L_max of the formal scans (scan_tier1_v1_4.csv)
+param_lmax_100m_1_km,1,L_max of the 100 m scan (hectometric_v1_4.csv)
+param_recall_budget_4_km,4,Recall@budget (end_to_end_hrrs_v1_4.csv)
+param_e2e_sigma_150,150,sigma of the end-to-end audit (end_to_end_hrrs_v1_4.csv)
+param_e2e_sigma_350,350,sigma of the end-to-end audit (end_to_end_hrrs_v1_4.csv)
+param_dose_shift_0_pct,0,dose levels of axis a: PK shift (dose_response_v1_4.csv)
+param_dose_shift_5_pct,5,dose levels of axis a: PK shift (dose_response_v1_4.csv)
+param_dose_shift_10_pct,10,dose levels of axis a: PK shift (dose_response_v1_4.csv)
+param_dose_shift_15_pct,15,dose levels of axis a: PK shift (dose_response_v1_4.csv)
+param_dose_shift_20_pct,20,dose levels of axis a: PK shift (dose_response_v1_4.csv)
+param_dose_missing_0_pct,0,dose levels of axis b: missing PK (dose_response_v1_4.csv)
+param_dose_missing_5_pct,5,dose levels of axis b: missing PK (dose_response_v1_4.csv)
+param_dose_missing_10_pct,10,dose levels of axis b: missing PK (dose_response_v1_4.csv)
+corridor_start_km,26.5,dsda/hrrs.py AXIS
+corridor_end_km,42.5,dsda/hrrs.py AXIS
+corridor_length_km,16,AXIS length
+n_posts,16,integer posts PK 27-42
+pk_origin,27,PK of the chainage origin (first post)
+corridor_oss_share_pct,100,corridor OSS / corridor OSS (%)
+holdout_2010_test_years,5,evaluation years of origin <= 2010
+holdout_2011_test_years,4,evaluation years of origin <= 2011
+holdout_2012_test_years,3,evaluation years of origin <= 2012
+n_subsections,3,DGPC sub-sections
+sub-S1_start_km,26.5,sub-section span
+sub-S1_end_km,31.5,sub-section span
+sub-S1_length_km,5,posts x 1 km
+sub-S2_start_km,31.5,sub-section span
+sub-S2_end_km,36.5,sub-section span
+sub-S2_length_km,5,posts x 1 km
+sub-S3_start_km,36.5,sub-section span
+sub-S3_end_km,42.5,sub-section span
+sub-S3_length_km,6,posts x 1 km
+param_oss_fatal_weight,10,(OSS - I) / F on fatal crashes of data/rr27_82_anonymized.csv
+param_oss_weight_grid_1,5,OSS_WEIGHTS
+param_oss_weight_grid_2,10,OSS_WEIGHTS
+param_oss_weight_grid_3,15,OSS_WEIGHTS
+param_oss_weight_grid_4,20,OSS_WEIGHTS
+param_dedup_minutes,60,duplicate rule of the registry audit
+param_dedup_km,1,duplicate rule of the registry audit
+trend_df,7,df of the quasi-Poisson t test
+period_early_years,5,years in 2007-2011
+period_late_years,4,years in 2012-2015
+pk41_oss_rank,1,rank of PK 41 by cumulative OSS
